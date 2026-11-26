@@ -1,6 +1,7 @@
 **/*.md
 **/.next/
 **/dist/
+**/coverage/
 **/next-env.d.ts
 pnpm-lock.yaml
 .agents/

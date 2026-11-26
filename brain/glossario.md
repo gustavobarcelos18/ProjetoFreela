@@ -21,3 +21,8 @@ Status: **em vigor** (D25).
 | Cidade | `City` | Município conforme o IBGE |
 | Administrador | `Admin` | Usuário que analisa documentos e mantém os cadastros |
 | Selo | `Badge` | Marca exibida no perfil, como verificado ou fundador |
+| Cadastro | `SignUp` | Criação de uma conta por um visitante |
+| Nome completo | `FullName` | Nome e sobrenome do usuário |
+| E-mail | `Email` | Endereço usado para entrar na conta |
+| Senha | `Password` | Segredo usado para entrar na conta |
+| Declaração de maioridade | `hasDeclaredAdulthood` | Afirmação do usuário de que tem 18 anos ou mais |
