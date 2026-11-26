@@ -4,6 +4,7 @@
 **/coverage/
 **/next-env.d.ts
 pnpm-lock.yaml
+docs/historias/*.html
 .agents/
 .claude/
 .codex/

@@ -2,6 +2,12 @@
 
 Arquivos do Vitest terminam em `.test.ts` ou `.test.tsx`.
 
+## Cobertura (D59)
+- 100% de linhas, ramos, funções e instruções. O `check` falha abaixo disso.
+- Hoje a medição cobre somente `shared/core` (`vitest.config.js`). Pacote que ganhar testes entra no `include`, com a mesma meta.
+- Excluir arquivo da medição ou usar comentário para ignorar trecho (`v8 ignore`) exige a aprovação do usuário, com o motivo.
+- Cobertura não basta: todo teste confere um comportamento. Teste sem asserção, ou escrito só para somar cobertura, reprova a revisão.
+
 ## Regressão (D52)
 - Todo bug corrigido que pode voltar a acontecer ganha um teste automatizado, junto com a correção.
 - O teste reproduz o bug: falha sem a correção e passa com ela.

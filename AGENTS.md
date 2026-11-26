@@ -13,6 +13,8 @@ Responda sempre em português do Brasil.
 
 ## Depois de implementar
 
+Use o mapa de atualização de `brain/padroes/documentacao.md`.
+
 1. Registre o pedido em `brain/solucoes/` a partir de `_modelo.md`.
 2. Atualize `brain/catalogo.md` com o que ficou reutilizável.
 3. Decisão nova ou alterada: registre no arquivo do tema indicado em `brain/decisoes.md`.

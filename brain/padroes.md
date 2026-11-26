@@ -10,4 +10,5 @@ Status: **em vigor**.
 | [validacao-e-erros.md](padroes/validacao-e-erros.md) | validação de campos e formato de erro |
 | [git.md](padroes/git.md) | fases, commits e PR |
 | [testes.md](padroes/testes.md) | testes de regressão e de ponta a ponta |
-| [verificacao.md](padroes/verificacao.md) | ferramentas automáticas e comando `check` |
+| [verificacao.md](padroes/verificacao.md) | ferramentas automáticas e comandos |
+| [documentacao.md](padroes/documentacao.md) | como escrever o brain e o que atualizar |

@@ -1,1 +1,1 @@
-Leia e siga `brain/instrucoes/frontend.md`.
+Leia e siga `brain/instrucoes/shared.md`.

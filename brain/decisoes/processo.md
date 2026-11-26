@@ -13,3 +13,8 @@
 | D50 | 2026-11-26 | Documentos longos do brain divididos em partes por tema; o arquivo original vira índice | Pedido do usuário | Confirmada |
 | D51 | 2026-11-26 | Playwright roda sempre que necessário, sem as restrições de economia de tokens; substitui a D19 | Pedido do usuário | Confirmada (regras em `brain/padroes/testes.md`) |
 | D52 | 2026-11-26 | Todo bug corrigido que pode voltar ganha um teste automatizado | Pedido do usuário | Confirmada (regras em `brain/padroes/testes.md`) |
+| D56 | 2026-11-26 | Fluxo dos agentes: BA avalia a prontidão e valida a entrega; testes escritos antes do código; revisor separa bloqueante de sugestão | Modelo enviado pelo usuário em imagens, adaptado ao projeto | Confirmada (regras em `brain/papeis/`) |
+| D57 | 2026-11-26 | Modelos no Claude Code: BA e setup em Sonnet, dev e testes em Haiku, revisor em Opus | Escolha do usuário: o Haiku fica cercado pelo planejamento em Sonnet, pela revisão em Opus e pelas verificações automáticas | Confirmada |
+| D58 | 2026-11-26 | O brain tem o mesmo cuidado dos agentes: regras numeradas por área, com fonte e verificação; padrões em `brain/como-e/`; padrão de documentação | Pedido do usuário, para codificar de forma limpa | Confirmada (a classificação das regras [B] pode ser ajustada) |
+| D59 | 2026-11-26 | Meta de cobertura máxima: 100% de linhas, ramos, funções e instruções, exigida pelo `check` | Pedido do usuário | Confirmada (regras em `brain/padroes/testes.md`) |
+| D60 | 2026-11-26 | O revisor aprova os testes e o contrato antes do dev, além de revisar a entrega; complementa a D56 | Um teste mal interpretado viraria código errado | Confirmada (regras em `brain/papeis/`) |

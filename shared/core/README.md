@@ -11,6 +11,11 @@ Tipos e validações usados por todo o projeto. Não depende de React, Supabase,
 | `emailSchema` | `src/account/email.ts` | E-mail |
 | `passwordSchema` | `src/account/password.ts` | Senha |
 
+## Interno ao pacote
+| Nome | Arquivo | O que é |
+|---|---|---|
+| `brazilianPasswords` | `src/account/brazilian-passwords.ts` | Senhas comuns no Brasil que a biblioteca não tem (D55) |
+
 ## Uso
 Importar por `@app/core`. O que for público precisa ser exportado em `src/index.ts`.
 
