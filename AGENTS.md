@@ -5,7 +5,7 @@ Responda sempre em português do Brasil.
 
 ## Antes de implementar qualquer coisa
 
-1. Leia `brain/INDEX.md`. Abra somente os arquivos ligados à tarefa.
+1. Leia `brain/INDEX.md`. Abra somente os arquivos ligados à tarefa; quando um arquivo for índice, abra só as partes necessárias.
 2. Procure em `brain/catalogo.md` algo que já resolva o pedido, total ou parcialmente.
 3. Procure em `brain/solucoes/` um pedido parecido.
 4. Reaproveite ou estenda o que existe. Só crie algo novo se nada servir, e diga o motivo.
@@ -15,7 +15,7 @@ Responda sempre em português do Brasil.
 
 1. Registre o pedido em `brain/solucoes/` a partir de `_modelo.md`.
 2. Atualize `brain/catalogo.md` com o que ficou reutilizável.
-3. Decisão nova ou alterada: registre em `brain/decisoes.md`.
+3. Decisão nova ou alterada: registre no arquivo do tema indicado em `brain/decisoes.md`.
 4. Atualize `brain/INDEX.md` e `brain/pendencias.md`.
 
 A tarefa só está concluída depois desses registros.

@@ -21,3 +21,9 @@
 - Animar `transform` e `opacity`; evitar largura, altura e posição.
 - Título, texto e botão principal visíveis sem esperar a animação.
 - Testar em celular intermediário antes de aprovar.
+
+## Onde ler
+- Camadas: `brain/arquitetura/camadas.md`
+- Limites de código e nomes: `brain/padroes/codigo.md`
+- Validação e erros: `brain/padroes/validacao-e-erros.md`
+- App: `brain/arquitetura/app.md`

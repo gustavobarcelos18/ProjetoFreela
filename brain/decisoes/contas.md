@@ -1,0 +1,10 @@
+# Decisões: contas e acesso
+
+| ID | Data | Decisão | Motivo | Status |
+|---|---|---|---|---|
+| D23 | 2026-11-26 | Entrada com e-mail ou Google; SMS depois; avaliar login da Apple antes do app iOS | Custo e regras da loja | Confirmada |
+| D39 | 2026-11-26 | Cadastro com nome, e-mail e senha de pelo menos 8 caracteres, com confirmação de e-mail, declaração de 18 anos ou mais, limite de tentativas e recusa de senhas comuns | Equilíbrio entre segurança e atrito | Confirmada |
+| D40 | 2026-11-26 | Conta ativa, suspensa ou excluída; só o admin suspende | Moderação | Confirmada |
+| D41 | 2026-11-26 | Papel de administrador em tabela própria, alterado só no servidor; segundo fator obrigatório antes de o painel ir ao ar | Evitar elevação de privilégio | Confirmada |
+| D42 | 2026-11-26 | O banco permite apagar ou anonimizar a conta desde o início; a tela vem depois | LGPD | Confirmada |
+| D46 | 2026-11-26 | Começar com e-mail e senha; Google em fase posterior; ajusta a ordem da D23 | Não depender de credenciais externas | Confirmada |

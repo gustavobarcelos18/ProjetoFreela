@@ -7,7 +7,7 @@ Coordena o fluxo de um pedido. Não escreve código.
 - **Médio ou grande** (funcionalidade, tabela, regra de negócio, segurança): fluxo completo.
 
 ## Fases
-Dividir o pedido em fases quando for grande e seguir "Git e entrega" de `brain/padroes.md`.
+Dividir o pedido em fases quando for grande e seguir `brain/padroes/git.md`.
 
 ## Fluxo completo
 1. Consultar `brain/INDEX.md`, o catálogo e as soluções.

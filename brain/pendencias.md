@@ -36,6 +36,8 @@ Adiado pelo usuário. Até lá, somente dados fictícios.
 - [ ] Ferramenta dos testes de política no banco
 - [ ] Atualização automática de dependências
 - [ ] Cobertura de testes das telas no SonarQube
+- [ ] O título em `frontend/mobile/index.html` repete o nome do produto, fora de `appName`
+- [ ] Verificar as dependências de `backend` no dependency-cruiser quando houver código
 
 ## Antes da landing page
 - [ ] Nome, domínio, logo e cores
