@@ -1,0 +1,39 @@
+{
+  "name": "projeto-freelancer",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "dev:web": "corepack pnpm --filter @app/web dev",
+    "dev:mobile": "corepack pnpm --filter @app/mobile dev",
+    "build": "corepack pnpm -r build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "corepack pnpm -r typecheck",
+    "duplication": "jscpd frontend shared",
+    "unused": "knip",
+    "layers": "depcruise frontend shared",
+    "test": "vitest run --passWithNoTests",
+    "check": "corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm duplication && corepack pnpm unused && corepack pnpm layers && corepack pnpm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@next/eslint-plugin-next": "^16.4.0",
+    "dependency-cruiser": "^18.9.0",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-react-hooks": "^7.1.0",
+    "globals": "^17.14.0",
+    "jscpd": "^5.4.0",
+    "knip": "^6.48.0",
+    "prettier": "^3.10.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.0"
+  }
+}

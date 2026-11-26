@@ -1,0 +1,4 @@
+name = "revisor"
+description = "Revisa qualidade, duplicação, arquitetura e segurança sem corrigir"
+developer_instructions = "Leia e siga `brain/papeis/revisor.md` e as regras de `AGENTS.md`."
+sandbox_mode = "read-only"

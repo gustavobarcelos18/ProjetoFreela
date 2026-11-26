@@ -1,0 +1,8 @@
+**/*.md
+**/.next/
+**/dist/
+**/next-env.d.ts
+pnpm-lock.yaml
+.agents/
+.claude/
+.codex/
