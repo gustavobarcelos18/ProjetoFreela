@@ -1,8 +1,7 @@
 # Pendências
 
 ## Próximas
-- [ ] Decidir a visibilidade do repositório: criado como público, a D37 define privado. Nada enviado ainda
-- [ ] Enviar `main` e `fase-0/preparacao` e abrir o PR da fase 0
+- [ ] Abrir o PR da fase 0 e conferir a primeira execução da integração contínua
 - [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
 - [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
 - [ ] Fase 1 da história 0001: validações em `shared/core`, com cobertura de testes

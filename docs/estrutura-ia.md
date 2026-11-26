@@ -21,4 +21,4 @@ O conteúdo é escrito uma vez, em `AGENTS.md` e `brain/`. Os demais arquivos s�
 - [x] Hook de pre-commit
 - [ ] Integração contínua (workflow criado, ainda sem execução)
 - [x] Repositório Git local com commits
-- [ ] Código enviado ao GitHub
+- [x] Código enviado ao GitHub

@@ -7,7 +7,7 @@
 | D11 | 2026-11-25 | Ferramentas: Claude Code e Codex; regras em `AGENTS.md`; Copilot removido | Ferramentas do usuário | Confirmada |
 | D19 | 2026-11-26 | Playwright nos testes dos fluxos principais, economizando tokens | Escolha do usuário, com ressalva | Confirmada (regras em `brain/padroes/testes.md`) |
 | D25 | 2026-11-26 | Glossário em vigor | Um nome por conceito | Confirmada |
-| D37 | 2026-11-26 | Repositório privado no GitHub, com Actions rodando `check` e migrações | Integração contínua | Confirmada (repositório ainda não criado) |
+| D37 | 2026-11-26 | Repositório privado no GitHub, com Actions rodando `check` e migrações | Integração contínua | Confirmada (repositório privado criado) |
 | D38 | 2026-11-26 | Testes: Vitest nas regras, testes de política no banco e Playwright | Cobrir regra e acesso indevido | Confirmada |
 | D47 | 2026-11-26 | Trabalho em fases, um commit por passo e PR ao fim de cada fase; GitHub Actions com verificações e SonarQube desde o início; complementa a D37 | Pedido do usuário | Confirmada |
 | D50 | 2026-11-26 | Documentos longos do brain divididos em partes por tema; o arquivo original vira índice | Pedido do usuário | Confirmada |
