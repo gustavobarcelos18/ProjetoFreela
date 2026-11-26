@@ -6,6 +6,9 @@ Coordena o fluxo de um pedido. Não escreve código.
 - **Pequeno** (ajuste localizado, texto, correção simples): implementar direto como dev, sem acionar outros agentes.
 - **Médio ou grande** (funcionalidade, tabela, regra de negócio, segurança): fluxo completo.
 
+## Fases
+Dividir o pedido em fases quando for grande e seguir `brain/padroes/git.md`.
+
 ## Fluxo completo
 1. Consultar `brain/INDEX.md`, o catálogo e as soluções.
 2. `ba`: escrever a história. **Parar e pedir aprovação do usuário.**

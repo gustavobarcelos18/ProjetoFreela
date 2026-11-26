@@ -1,27 +1,42 @@
 # Pendências
 
 ## Próximas
-- [ ] Aprovar a história `docs/historias/0001-cadastro-e-login.md` e responder às perguntas dela
-- [ ] Instalar Docker ou equivalente, para o Supabase local
-- [ ] Criar as credenciais de login com Google (pede confirmação: recurso externo)
-- [ ] Primeiro commit
-- [ ] Criar o repositório privado no GitHub (pede confirmação: recurso externo)
+- [ ] Abrir o PR da fase 0 e conferir a primeira execução da integração contínua
+- [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
+- [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
+- [ ] Fase 1 da história 0001: validações em `shared/core`, com cobertura de testes
+- [ ] Instalar Docker no computador de casa, antes da fase 2
+- [ ] Criar as credenciais de login com Google, antes da fase 5 (pede confirmação: recurso externo)
 - [ ] Criar os projetos no Supabase para homologação e produção (pede confirmação: recurso externo)
 
 ## Produto
+- [ ] Busca: em discussão (`docs/busca.md`)
 - [ ] Lista de categorias, profissões e serviços iniciais
 - [ ] Localização: haverá bairro? E atendimento online?
-- [ ] Administração: quem analisa os documentos e quantos níveis de acesso
+- [ ] Verificação por automação ou IA: ferramenta, custo, dados enviados a terceiros e se a recusa também passa por um admin
+- [ ] Telefone: confirmar a posse por código (SMS ou WhatsApp) ou validar só o formato
+- [ ] Administração: quem analisa os casos em dúvida e quantos níveis de acesso
 - [ ] Antecedência do aviso de vencimento
 - [ ] "Fundador": quantos profissionais e quantos meses
 - [ ] Definir o orçamento com um familiar
 - [ ] Valor e benefícios da assinatura
+
+## Antes de ter usuários reais
+Adiado pelo usuário. Até lá, somente dados fictícios.
 - [ ] Jurídico (obrigatório antes de coletar dados e documentos reais, inclusive CPF)
+- [ ] Hospedagem do site (o plano grátis da Vercel não permite uso comercial)
+- [ ] Envio de e-mail, monitoramento de erros e canal de suporte
+- [ ] Backup: perda aceitável, tempo de retorno e teste de restauração
+- [ ] Recusa de senhas vazadas no servidor (conferir o plano do Supabase)
+- [ ] Metas de acessibilidade (sugestão: WCAG 2.2 AA) e de desempenho (Core Web Vitals)
+- [ ] Métricas de sucesso e consentimento de cookies
 
 ## Técnicas
-- [ ] Hospedagem do site (o plano grátis da Vercel não permite uso comercial)
-- [ ] Envio de e-mail, monitoramento de erros e backup
 - [ ] Ferramenta dos testes de política no banco
+- [ ] Atualização automática de dependências
+- [ ] Cobertura de testes das telas no SonarQube
+- [ ] O título em `frontend/mobile/index.html` repete o nome do produto, fora de `appName`
+- [ ] Verificar as dependências de `backend` no dependency-cruiser quando houver código
 
 ## Antes da landing page
 - [ ] Nome, domínio, logo e cores
@@ -38,4 +53,5 @@
 - Hospedagem e Supabase em plano pago ao ir para produção
 - Serviço de compilação para iOS, se não houver Mac
 - Domínio
+- Análise de documentos por automação ou IA
 - Consulta paga, se for preciso confirmar a titularidade do CPF

@@ -19,5 +19,6 @@ O conteúdo é escrito uma vez, em `AGENTS.md` e `brain/`. Os demais arquivos s�
 - [ ] Teste dos agentes no Claude Code e no Codex
 - [x] Verificações automáticas (`brain/padroes.md`)
 - [x] Hook de pre-commit
-- [ ] Integração contínua
-- [x] Repositório Git local (sem commits)
+- [ ] Integração contínua (workflow criado, ainda sem execução)
+- [x] Repositório Git local com commits
+- [x] Código enviado ao GitHub
