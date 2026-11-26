@@ -2,6 +2,7 @@
 
 - Telas não acessam o Supabase diretamente: usar `shared/api`.
 - Validação fica em `shared/core`; acesso e visibilidade são garantidos no banco (D32).
+- Todo campo restringe a digitação ao tipo esperado e mostra o erro junto dele (D45).
 - Tela usada pelo site e pelo app fica em `shared/features`, com a navegação fornecida pelo app (D33).
 - Estilos com Tailwind, formulários com React Hook Form e Zod, dados com TanStack Query (D34).
 - Procurar componente existente antes de criar.

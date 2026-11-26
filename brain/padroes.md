@@ -26,6 +26,23 @@ Também proibido: `any`, código comentado, código morto, número ou texto mág
 - Booleanos começam com `is`, `has` ou `can`.
 - Comentário explica o motivo, não repete o código.
 
+## Validação de campos (D45)
+- Todo campo tem três barreiras: a tela restringe a digitação, um esquema em `shared/core` valida o valor e o banco recusa o inválido (tipo, `not null`, `check`, único, chave estrangeira).
+- O banco é a última barreira: precisa recusar o valor mesmo quando a API é chamada direto.
+- Campo numérico não aceita letra. CPF e telefone são gravados só com dígitos.
+- CPF valida os dígitos verificadores; telefone valida DDD e formato.
+- A regra de formato é testada no esquema e no banco com os mesmos casos válidos e inválidos.
+
+## Erros (D44)
+- Um único formato em `shared/api`, com mensagens em português.
+
+## Git e entrega (D47)
+- Trabalho grande é dividido em fases; cada fase tem um branch criado a partir da `main`.
+- Um commit por passo concluído, com a verificação aprovada.
+- Ao fim de cada fase, abrir PR para a `main`; a integração contínua roda as verificações, o build e o SonarQube.
+- A fase seguinte começa depois do merge. O merge é feito pelo usuário.
+- Mensagens de commit em português, com prefixo `feat`, `fix`, `docs`, `test`, `ci` ou `chore`.
+
 ## Testes de ponta a ponta (D19)
 - Playwright somente nos fluxos principais: cadastro e login, envio de documento, aprovação pelo admin, busca e contato.
 - O que o Vitest consegue testar não vira teste de ponta a ponta.
@@ -47,6 +64,6 @@ Também proibido: `any`, código comentado, código morto, número ou texto mág
 | Vitest | regras de negócio |
 
 Comando: `corepack pnpm check`. Roda no hook de pre-commit; falha bloqueia o commit.
-Integração contínua: pendente.
+Integração contínua: `.github/workflows/ci.yml` (ver `docs/integracao-continua.md`).
 
 Dependem de revisão humana ou do revisor: código comentado, textos mágicos, idioma, glossário e qualidade dos comentários.

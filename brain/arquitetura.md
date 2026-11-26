@@ -22,6 +22,7 @@ Status: **confirmada** (D07, D10, D14, D15, D32 a D38). Projeto base criado (000
 | Testes de regras | Vitest | sim, sem testes ainda |
 | Testes de política no banco | ferramenta a escolher | não |
 | Testes de ponta a ponta | Playwright | não |
+| Integração contínua | GitHub Actions e SonarQube Cloud | workflow criado, ainda sem execução |
 | Monorepo | pnpm via corepack, Node 24 | sim |
 
 TypeScript fica na versão 6 porque o `typescript-eslint` ainda não aceita a 7.
@@ -58,9 +59,9 @@ Verificadas por `.dependency-cruiser.cjs`. As regras de `shared/features` entram
 
 ## Onde ficam as regras (D32)
 - Acesso e visibilidade: no banco, por políticas e funções. O banco é a autoridade.
-- Formato dos dados: esquemas em `shared/core`, usados na tela e no servidor.
+- Formato dos dados: esquemas em `shared/core`, usados na tela e nas funções de servidor, e restrições equivalentes no banco (D45).
 - Integrações externas: funções de servidor do Supabase.
-- Não reescrever em TypeScript uma regra que o banco já garante.
+- Regras de acesso e visibilidade não são reescritas em TypeScript; somente as de formato existem nos dois lugares (D45).
 - O site não cria um backend próprio no Next.js que o app não consiga usar.
 
 ## Endereços do site (D35)
@@ -82,7 +83,10 @@ Local, homologação e produção.
 - CPF visível somente ao dono e ao administrador, e único entre as contas.
 - Após a verificação, apagar a imagem do documento e manter o resultado (confirmar com o jurídico).
 - Chaves administrativas nunca vão para o app nem para o navegador.
-- Validar entrada no servidor, não só na tela.
+- Validar entrada no servidor, não só na tela (D45).
+- Papel de administrador em tabela própria, alterado só no servidor, com segundo fator (D41).
+- Sessão do site em cookies (D43).
+- Contas podem ser apagadas ou anonimizadas (D42).
 
 ## Entidades iniciais
 Usuário, perfil profissional, categoria, profissão, serviço, cidade, área de atendimento, tipo de documento, exigência de documento, documento enviado, verificação, contato, avaliação, selo.

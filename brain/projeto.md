@@ -8,7 +8,9 @@ Vitrine de serviços: profissionais cadastram profissões e serviços, e cliente
 - Cidades conforme o IBGE; o modelo comporta o Brasil, mas só Minas Gerais é liberada (D28).
 
 ## Contas (confirmado)
-- Entrada com e-mail ou Google; SMS depois (D23).
+- Entrada com e-mail e senha primeiro; Google em fase posterior e SMS depois (D23, D46).
+- Cadastro com nome, e-mail e senha, confirmação de e-mail e declaração de 18 anos ou mais (D39).
+- Conta ativa, suspensa ou excluída; só o admin suspende (D40).
 - A mesma conta alterna entre cliente e profissional (D17).
 - A busca não exige conta; o contato exige login (D20).
 - O CPF é coletado uma única vez por conta, nos dois papéis (D18), no primeiro contato ou ao ativar o perfil profissional, o que vier primeiro (D21).
@@ -24,6 +26,8 @@ Vitrine de serviços: profissionais cadastram profissões e serviços, e cliente
 - Serviços em lista padronizada por profissão, editável pelo admin, com descrição livre (D27).
 - Ordem na busca: nota, perfil completo e rodízio (D30).
 - Telefone liberado somente pelo botão de contato (D31).
+- O profissional delimita a área de atendimento, que pode incluir cidades além daquela onde mora (D48).
+- Detalhes da busca em discussão: `docs/busca.md`.
 
 ## Monetização
 Grátis no início e assinatura depois. Quem paga, valor e benefícios: em aberto.
@@ -40,7 +44,7 @@ Regras:
 - Quem tem várias profissões é liberado em cada uma separadamente.
 - Documento vencido retira o profissional daquela profissão até a renovação.
 - Situações: pendente, aprovado, recusado (com motivo), vencido.
-- Análise manual por um administrador no início.
+- Análise prévia por automação ou IA; em caso de dúvida, um administrador (D49).
 - Registrar número e estado do registro profissional e o histórico das análises, e avisar antes do vencimento (D29).
 
 | Profissão (exemplos) | Obrigatório além da identidade | Opcional |

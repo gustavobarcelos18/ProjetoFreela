@@ -42,3 +42,14 @@ Não apagar decisões antigas. Se mudar, marcar como "substituída por Dxx".
 | D36 | 2026-11-26 | Ambientes local, homologação e produção, com Supabase em São Paulo | Testar sem afetar usuários | Confirmada |
 | D37 | 2026-11-26 | Repositório privado no GitHub, com Actions rodando `check` e migrações | Integração contínua | Confirmada (repositório ainda não criado) |
 | D38 | 2026-11-26 | Testes: Vitest nas regras, testes de política no banco e Playwright | Cobrir regra e acesso indevido | Confirmada |
+| D39 | 2026-11-26 | Cadastro com nome, e-mail e senha de pelo menos 8 caracteres, com confirmação de e-mail, declaração de 18 anos ou mais, limite de tentativas e recusa de senhas comuns | Equilíbrio entre segurança e atrito | Confirmada |
+| D40 | 2026-11-26 | Conta ativa, suspensa ou excluída; só o admin suspende | Moderação | Confirmada |
+| D41 | 2026-11-26 | Papel de administrador em tabela própria, alterado só no servidor; segundo fator obrigatório antes de o painel ir ao ar | Evitar elevação de privilégio | Confirmada |
+| D42 | 2026-11-26 | O banco permite apagar ou anonimizar a conta desde o início; a tela vem depois | LGPD | Confirmada |
+| D43 | 2026-11-26 | Sessão do site em cookies, com a integração do Supabase para Next.js | Páginas protegidas no servidor | Confirmada |
+| D44 | 2026-11-26 | Formato único de erro em `shared/api`, com mensagens em português | Telas consistentes | Confirmada |
+| D45 | 2026-11-26 | Todo campo é validado na tela e no servidor, com o banco como última barreira; ajusta a D32 | O site e o app acessam o Supabase direto, e a tela pode ser contornada | Confirmada |
+| D46 | 2026-11-26 | Começar com e-mail e senha; Google em fase posterior; ajusta a ordem da D23 | Não depender de credenciais externas | Confirmada |
+| D47 | 2026-11-26 | Trabalho em fases, um commit por passo e PR ao fim de cada fase; GitHub Actions com verificações e SonarQube desde o início; complementa a D37 | Pedido do usuário | Confirmada |
+| D48 | 2026-11-26 | O profissional delimita a área de atendimento, independente da cidade onde mora | Atender cidades vizinhas | Confirmada |
+| D49 | 2026-11-26 | Documentos analisados primeiro por automação ou IA; em caso de dúvida, por um admin; ajusta a D13 e a D29 | Reduzir trabalho manual | Confirmada (ferramenta em aberto) |
