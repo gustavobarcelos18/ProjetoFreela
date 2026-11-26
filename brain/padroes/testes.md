@@ -1,5 +1,7 @@
 # Testes
 
+Arquivos do Vitest terminam em `.test.ts` ou `.test.tsx`.
+
 ## Regressão (D52)
 - Todo bug corrigido que pode voltar a acontecer ganha um teste automatizado, junto com a correção.
 - O teste reproduz o bug: falha sem a correção e passa com ela.

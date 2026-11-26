@@ -41,6 +41,7 @@ export const fullNameCases: { accepted: Accepted[]; rejected: string[] } = {
     unchanged("Maria D'Ávila"),
     unchanged('Pedro Sant-Anna'),
     unchanged('Ελένη Παππά'),
+    unchanged('राम कुमार'),
     unchanged(nameWithLength(maxNameLength)),
     unchanged(nameWithLength(maxNameLength, rareLetter)),
     { typed: '  Ana   Silva  ', stored: 'Ana Silva' },

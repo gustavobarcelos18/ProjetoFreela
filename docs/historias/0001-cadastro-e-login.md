@@ -48,6 +48,8 @@ Cada fase termina em um PR (D47).
 | 4 | Entrada, saída, página protegida e nova senha | 10 a 15, 18 | Fase 3 |
 | 5 | Entrada com o Google | 3, 4, 6 | Credenciais do Google |
 
+Fase 1: validações prontas (`brain/solucoes/0009-validacoes-do-cadastro.md`).
+
 ## Testes
 - Vitest: validações.
 - Banco: políticas de acesso e restrições.

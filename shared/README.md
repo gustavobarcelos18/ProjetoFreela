@@ -4,7 +4,7 @@ Código usado por mais de uma parte do projeto.
 
 | Pasta | Pacote | Conteúdo | Situação |
 |---|---|---|---|
-| [core/](core/README.md) | `@app/core` | Tipos e validações | criado, só com o nome do produto |
+| [core/](core/README.md) | `@app/core` | Tipos e validações | criado, com as validações do cadastro |
 | [ui/](ui/README.md) | `@app/ui` | Componentes e animações | criado |
 | `api/` | | Acesso ao Supabase | ainda não criado |
 | `features/` | | Telas e fluxos comuns ao site e ao app (D33) | ainda não criado |

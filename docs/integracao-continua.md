@@ -5,7 +5,7 @@ Workflow: `.github/workflows/ci.yml`. Roda em todo PR para a `main` e em todo pu
 | Job | O que faz |
 |---|---|
 | Verificações e build | instala as dependências, roda `check` e `build` |
-| SonarQube | analisa o código e falha se o quality gate reprovar |
+| SonarQube | gera a cobertura, analisa o código e falha se o quality gate reprovar |
 
 ## Configurar o SonarQube Cloud
 1. Entrar em sonarcloud.io com a conta do GitHub e importar o repositório.
@@ -25,5 +25,5 @@ Sem a variável `SONAR_PROJECT_KEY`, o job do SonarQube aparece como ignorado, e
 - Repositório privado no GitHub Free: não há proteção de branch nem verificação obrigatória antes do merge; a regra de só fazer merge com a verificação aprovada é manual.
 
 ## Pendente
-- Relatório de cobertura, junto com os primeiros testes (fase 1 da história 0001).
+- Cobertura fora de `shared/core`, antes da fase 3.
 - Testes de banco e Playwright, nas fases em que forem criados.

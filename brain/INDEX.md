@@ -41,3 +41,4 @@ Os quatro primeiros são índices: abra a parte indicada, não a pasta inteira.
 - [0006](solucoes/0006-decisoes-antes-de-construir.md): decisões antes de construir. Tags: decisões, contas, CPF, Playwright, região
 - [0007](solucoes/0007-decisoes-git-e-ci.md): decisões, Git e CI. Tags: validação, cadastro, busca, fases, PR, GitHub Actions, SonarQube
 - [0008](solucoes/0008-divisao-dos-documentos.md): divisão e preenchimento dos documentos. Tags: documentação, brain, índice, README, tokens
+- [0009](solucoes/0009-validacoes-do-cadastro.md): validações do cadastro. Tags: cadastro, validação, Zod, senha, e-mail, Vitest, SonarQube

@@ -2,7 +2,7 @@
 
 - Data: 2026-11-26
 - Tags: decisões, validação, cadastro, busca, Git, PR, fases, GitHub Actions, SonarQube
-- Status: parcial (branches enviados ao GitHub; faltam o PR e a primeira execução do workflow)
+- Status: parcial (PR da fase 0 integrado; falta conferir o workflow e configurar o SonarQube)
 
 ## Pedido
 Fechar o que faltava para codificar, criar os commits, ter GitHub Actions desde o início, trabalhar em fases com PR ao fim de cada uma e acionar o SonarQube.
