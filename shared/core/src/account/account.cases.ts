@@ -1,18 +1,28 @@
 // Casos de formato usados no esquema e, na fase 2, no banco (brain/padroes/validacao-e-erros.md).
+// O banco guarda `stored`: espaços e apóstrofos já chegam normalizados.
 // Os tamanhos são repetidos aqui de propósito, para o teste não copiar o que testa.
+// Caracteres invisíveis são escritos como código, para o editor não alterá-los.
 const maxNameLength = 120;
 const maxEmailLength = 254;
+const maxLocalPartLength = 64;
+const maxLabelLength = 63;
+const tooManyMarks = 5;
 const surname = ' Silva';
-const maxLabelLength = 60;
 const domain = '@exemplo.com.br';
 
-const nameWithLength = (length: number) => 'a'.repeat(length - surname.length) + surname;
+// Letra fora do plano básico: conta como um caractere, mas ocupa duas posições em JavaScript.
+const rareLetter = '\u{20000}';
 
-// Domínio com partes de até 63 caracteres, como o protocolo exige.
+const nameWithLength = (length: number, letter = 'a') =>
+  letter.repeat(length - surname.length) + surname;
+
+// Endereço no tamanho pedido, com a parte antes do @ e as três primeiras partes do domínio no limite.
 const longEmail = (length: number) => {
+  const localPart = 'a'.repeat(maxLocalPartLength);
   const label = 'b'.repeat(maxLabelLength);
-  const ending = `@${label}.${label}.${label}.com`;
-  return 'a'.repeat(length - ending.length) + ending;
+  const start = `${localPart}@${label}.${label}.`;
+  const ending = '.com';
+  return start + 'c'.repeat(length - start.length - ending.length) + ending;
 };
 
 interface Accepted {
@@ -30,10 +40,13 @@ export const fullNameCases: { accepted: Accepted[]; rejected: string[] } = {
     unchanged('João da Conceição'),
     unchanged("Maria D'Ávila"),
     unchanged('Pedro Sant-Anna'),
+    unchanged('Ελένη Παππά'),
     unchanged(nameWithLength(maxNameLength)),
+    unchanged(nameWithLength(maxNameLength, rareLetter)),
     { typed: '  Ana   Silva  ', stored: 'Ana Silva' },
-    { typed: 'Maria D’Ávila', stored: "Maria D'Ávila" },
-    { typed: 'José Silva', stored: 'José Silva' },
+    { typed: 'Maria D\u2019Ávila', stored: "Maria D'Ávila" },
+    { typed: 'Maria D\u02BCÁvila', stored: "Maria D'Ávila" },
+    { typed: 'Jose\u0301 Silva', stored: 'José Silva' },
   ],
   rejected: [
     '',
@@ -45,11 +58,20 @@ export const fullNameCases: { accepted: Accepted[]; rejected: string[] } = {
     'Ana_Silva Souza',
     'Ana\tSilva',
     'Ana\nSilva',
+    'Ana\u00A0Silva',
     'Ana -',
     "' Silva",
     '--- ---',
     'Ana 😀',
     '<b>Ana</b> Silva',
+    // Letras e marcas que não aparecem na tela.
+    '\u3164 \u3164',
+    '\u115F\u1160 \uFFA0',
+    'Ana\uFE0F Silva',
+    'Ana\u034F Silva',
+    '\u02BC\u02BC \u02BC\u02BC',
+    // Marcas empilhadas sobre a mesma letra.
+    `Ana${'\u0301'.repeat(tooManyMarks)} Silva`,
     nameWithLength(maxNameLength + 1),
   ],
 };
@@ -62,13 +84,18 @@ export const emailCases: { accepted: Accepted[]; rejected: string[] } = {
     { typed: `  Ana${domain.toUpperCase()}  `, stored: `ana${domain}` },
   ],
   rejected: [
-    '',
     'ana',
     'ana@',
     domain,
     'ana@exemplo',
     `ana silva${domain}`,
     `ana@@exemplo.com`,
+    'ana@exemplo-.com',
+    'ana@-exemplo.com',
+    // O sinal Kelvin vira "k" em minúsculas e não pode ser aceito por isso.
+    `\u212Aate${domain}`,
+    `${'a'.repeat(maxLocalPartLength + 1)}${domain}`,
+    `ana@${'b'.repeat(maxLabelLength + 1)}.com`,
     longEmail(maxEmailLength + 1),
   ],
 };

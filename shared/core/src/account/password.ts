@@ -19,6 +19,7 @@ const message = {
 // A senha não é aparada nem alterada: vale exatamente o que foi digitado.
 export const passwordSchema = z
   .string(message.required)
+  .min(1, { error: message.required, abort: true })
   .refine((typed) => Array.from(typed).length >= minLength, {
     error: message.tooShort,
     abort: true,

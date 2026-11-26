@@ -3,11 +3,13 @@ import { passwordSchema } from './password';
 
 const maxBytes = 72;
 const bytesPerAccent = 2;
+const required = 'Informe uma senha.';
 const tooShort = 'A senha precisa ter pelo menos 8 caracteres.';
 const tooLong = 'A senha é longa demais. Use uma senha menor.';
 const common = 'Essa senha é muito comum. Escolha outra.';
 
-const firstMessage = (typed: unknown) => passwordSchema.safeParse(typed).error?.issues[0]?.message;
+const messages = (typed: unknown) =>
+  passwordSchema.safeParse(typed).error?.issues.map((issue) => issue.message);
 
 describe('senha', () => {
   it.each([
@@ -20,25 +22,29 @@ describe('senha', () => {
     expect(passwordSchema.parse(typed)).toBe(typed);
   });
 
-  it.each(['', 'k7#Vq2!', '😀😀😀😀'])('recusa "%s" por ter menos de 8 caracteres', (typed) => {
-    expect(firstMessage(typed)).toBe(tooShort);
-  });
+  // "123456" também está na lista de comuns: só a primeira falha é mostrada.
+  it.each(['123456', 'k7#Vq2!', '😀😀😀😀'])(
+    'recusa "%s" por ter menos de 8 caracteres',
+    (typed) => {
+      expect(messages(typed)).toEqual([tooShort]);
+    },
+  );
 
   it.each(['x'.repeat(maxBytes + 1), 'ç'.repeat(maxBytes / bytesPerAccent + 1)])(
     'recusa "%s" por passar de 72 bytes',
     (typed) => {
-      expect(firstMessage(typed)).toBe(tooLong);
+      expect(messages(typed)).toEqual([tooLong]);
     },
   );
 
   it.each(['12345678', 'password', 'PassWord', 'qwerty123', '11111111', 'senha123'])(
     'recusa a senha comum "%s"',
     (typed) => {
-      expect(firstMessage(typed)).toBe(common);
+      expect(messages(typed)).toEqual([common]);
     },
   );
 
-  it('recusa o que não é texto', () => {
-    expect(firstMessage(undefined)).toBe('Informe uma senha.');
+  it.each([undefined, ''])('pede a senha quando recebe %j', (typed) => {
+    expect(messages(typed)).toEqual([required]);
   });
 });
