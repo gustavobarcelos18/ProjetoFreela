@@ -44,6 +44,14 @@ describe('senha', () => {
     },
   );
 
+  // Não estão na lista da biblioteca e passavam antes do complemento brasileiro.
+  it.each(['senha1234', 'Mudar123', 'brasil123', 'Corinthians', 'jesuscristo', '87654321'])(
+    'recusa a senha comum no Brasil "%s"',
+    (typed) => {
+      expect(messages(typed)).toEqual([common]);
+    },
+  );
+
   it.each([undefined, ''])('pede a senha quando recebe %j', (typed) => {
     expect(messages(typed)).toEqual([required]);
   });

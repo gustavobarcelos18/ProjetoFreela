@@ -1,7 +1,7 @@
 # Pendências
 
 ## Próximas
-- [ ] Enviar `fase-1/validacoes` e abrir o PR da fase 1
+- [ ] Abrir o PR da fase 1
 - [ ] Conferir o resultado da integração contínua no GitHub
 - [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
 - [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
@@ -12,7 +12,7 @@
 ## Cadastro (levantadas na fase 1)
 - [ ] Fase 2: o banco repetir a regra do nome (normalização, apóstrofos, caracteres invisíveis e limite de marcas) e os limites de cada parte do e-mail; o PostgreSQL não tem equivalente direto para parte disso
 - [ ] Fase 2: recusar senha comum, senha curta e e-mail inválido no servidor, mesmo com o Supabase Auth chamado direto (conferir como o Auth conta o tamanho)
-- [ ] A lista de senhas deixa passar, por exemplo, `senha1234`, `mudar123`, `brasil123`, `corinthians` e oito espaços: decidir se haverá complemento
+- [ ] Senha formada só por espaços é aceita: decidir se deve ser recusada
 - [ ] Restringir o nome ao alfabeto latino? Simplifica o banco e fecha o caso de um preenchedor invisível raro (U+16FE4)
 - [ ] Fase 3: a lista de senhas acrescenta cerca de 200 KB comprimidos ao download de quem usar o cadastro
 

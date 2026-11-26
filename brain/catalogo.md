@@ -11,6 +11,7 @@ Consultar antes de criar qualquer coisa. Registrar só o que existe no código.
 | `fullNameSchema` | validação | `shared/core/src/account/full-name.ts` | Nome e sobrenome, já normalizados (D53) | `@app/core` | 0009 |
 | `emailSchema` | validação | `shared/core/src/account/email.ts` | E-mail válido, em minúsculas | `@app/core` | 0009 |
 | `passwordSchema` | validação | `shared/core/src/account/password.ts` | 8 caracteres ou mais, até 72 bytes, fora da lista de comuns | `@app/core` | 0009 |
+| `brazilianPasswords` | constante | `shared/core/src/account/brazilian-passwords.ts` | Senhas comuns no Brasil que a biblioteca não tem | interno a `shared/core` | 0009 |
 | `fullNameCases`, `emailCases` | casos de teste | `shared/core/src/account/account.cases.ts` | Valores aceitos e recusados, para o esquema e o banco | interno a `shared/core` | 0009 |
 
 Tipos: componente, função, hook, constante, tema, tipo, validação, consulta, tabela, política de acesso.

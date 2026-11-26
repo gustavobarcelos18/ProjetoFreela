@@ -1,12 +1,13 @@
 import { dictionary } from '@zxcvbn-ts/language-common';
 import { z } from 'zod';
+import { brazilianPasswords } from './brazilian-passwords';
 
 const minLength = 8;
 // O Supabase Auth guarda a senha com bcrypt, que só considera os primeiros 72 bytes.
 const maxBytes = 72;
 
-// A lista da biblioteca é toda em minúsculas.
-const commonPasswords = new Set(dictionary['passwords-common']);
+// As duas listas são em minúsculas.
+const commonPasswords = new Set([...dictionary['passwords-common'], ...brazilianPasswords]);
 const encoder = new TextEncoder();
 
 const message = {

@@ -3,7 +3,7 @@
 - Entrada com e-mail e senha primeiro; Google em fase posterior e SMS depois (D23, D46).
 - Cadastro com nome, e-mail e senha, confirmação de e-mail e declaração de 18 anos ou mais (D39).
 - Nome e sobrenome, somente letras, espaço, hífen e apóstrofo, de 3 a 120 caracteres (D53).
-- Senhas comuns são recusadas (D39, D54).
+- Senhas comuns são recusadas (D39, D54), incluindo as usadas no Brasil (D55).
 - Conta ativa, suspensa ou excluída; só o admin suspende (D40).
 - A mesma conta alterna entre cliente e profissional (D17).
 - A busca não exige conta; o contato exige login (D20).
