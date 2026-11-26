@@ -28,6 +28,7 @@ Antes de alterar `backend/`, `frontend/` ou `shared/`, leia as instruções da �
 ## Regras fixas
 
 - Siga `brain/arquitetura.md` e `brain/padroes.md`.
+- Todo bug corrigido que pode voltar ganha um teste automatizado (`brain/padroes/testes.md`).
 - Use os nomes de `brain/glossario.md`. Termo novo entra lá antes de ir para o código.
 - Item marcado como **proposta** precisa de confirmação do usuário antes de virar código.
 - Nunca grave senhas, chaves ou dados pessoais reais no código ou no brain.
