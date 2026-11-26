@@ -10,6 +10,8 @@ export default defineConfig({
       include: ['shared/core/src/**/*.ts'],
       exclude: ['**/*.cases.ts'],
       reporter: ['text', 'lcov'],
+      // Meta máxima (D59): abaixo disso o comando falha.
+      thresholds: { 100: true },
     },
   },
 });

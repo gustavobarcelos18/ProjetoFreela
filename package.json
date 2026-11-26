@@ -20,7 +20,7 @@
     "layers": "depcruise frontend shared",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "check": "corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm duplication && corepack pnpm unused && corepack pnpm layers && corepack pnpm test"
+    "check": "corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm duplication && corepack pnpm unused && corepack pnpm layers && corepack pnpm test:coverage"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
