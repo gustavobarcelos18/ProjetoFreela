@@ -18,12 +18,14 @@
     "duplication": "jscpd frontend shared",
     "unused": "knip",
     "layers": "depcruise frontend shared",
-    "test": "vitest run --passWithNoTests",
-    "check": "corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm duplication && corepack pnpm unused && corepack pnpm layers && corepack pnpm test"
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "check": "corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm duplication && corepack pnpm unused && corepack pnpm layers && corepack pnpm test:coverage"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
     "@next/eslint-plugin-next": "^16.4.0",
+    "@vitest/coverage-v8": "5.1.1",
     "dependency-cruiser": "^18.9.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.0",
@@ -34,6 +36,6 @@
     "prettier": "^3.10.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
-    "vitest": "^5.1.0"
+    "vitest": "5.1.1"
   }
 }

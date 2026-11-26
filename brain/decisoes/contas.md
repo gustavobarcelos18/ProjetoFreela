@@ -8,3 +8,6 @@
 | D41 | 2026-11-26 | Papel de administrador em tabela própria, alterado só no servidor; segundo fator obrigatório antes de o painel ir ao ar | Evitar elevação de privilégio | Confirmada |
 | D42 | 2026-11-26 | O banco permite apagar ou anonimizar a conta desde o início; a tela vem depois | LGPD | Confirmada |
 | D46 | 2026-11-26 | Começar com e-mail e senha; Google em fase posterior; ajusta a ordem da D23 | Não depender de credenciais externas | Confirmada |
+| D53 | 2026-11-26 | Nome com 3 a 120 caracteres, nome e sobrenome, somente letras, espaço, hífen e apóstrofo | Escolha do usuário | Confirmada |
+| D54 | 2026-11-26 | Senhas comuns recusadas pela lista de uma biblioteca; complementa a D39 | Escolha do usuário | Confirmada |
+| D55 | 2026-11-26 | A lista de senhas comuns é complementada com senhas brasileiras mantidas no projeto; complementa a D54 | Pedido do usuário | Confirmada |

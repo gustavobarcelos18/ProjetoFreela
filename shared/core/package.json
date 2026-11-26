@@ -2,10 +2,15 @@
   "name": "@app/core",
   "private": true,
   "type": "module",
+  "sideEffects": false,
   "exports": {
     ".": "./src/index.ts"
   },
   "scripts": {
     "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@zxcvbn-ts/language-common": "^4.2.0",
+    "zod": "^4.6.7"
   }
 }

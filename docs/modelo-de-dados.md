@@ -1,6 +1,6 @@
 # Modelo de dados
 
-Status: **proposta**, aguardando aprovação. Cobre somente a história 0001.
+Status: **proposta**, aguardando aprovação. Cobre somente a história 0001. Já confirmada: a regra de formato de `full_name` (D53).
 
 E-mail, senha e confirmação ficam em `auth.users`, controlada pelo Supabase.
 

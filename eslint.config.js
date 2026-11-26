@@ -10,7 +10,7 @@ import tseslint from 'typescript-eslint';
 const countOnlyCode = { skipBlankLines: true, skipComments: true };
 
 export default defineConfig(
-  globalIgnores(['**/node_modules/', '**/.next/', '**/dist/', '**/next-env.d.ts']),
+  globalIgnores(['**/node_modules/', '**/.next/', '**/dist/', '**/coverage/', '**/next-env.d.ts']),
   js.configs.recommended,
   {
     files: ['**/*.{js,cjs}'],

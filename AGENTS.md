@@ -13,6 +13,8 @@ Responda sempre em português do Brasil.
 
 ## Depois de implementar
 
+Use o mapa de atualização de `brain/padroes/documentacao.md`.
+
 1. Registre o pedido em `brain/solucoes/` a partir de `_modelo.md`.
 2. Atualize `brain/catalogo.md` com o que ficou reutilizável.
 3. Decisão nova ou alterada: registre no arquivo do tema indicado em `brain/decisoes.md`.
@@ -28,6 +30,7 @@ Antes de alterar `backend/`, `frontend/` ou `shared/`, leia as instruções da �
 ## Regras fixas
 
 - Siga `brain/arquitetura.md` e `brain/padroes.md`.
+- Todo bug corrigido que pode voltar ganha um teste automatizado (`brain/padroes/testes.md`).
 - Use os nomes de `brain/glossario.md`. Termo novo entra lá antes de ir para o código.
 - Item marcado como **proposta** precisa de confirmação do usuário antes de virar código.
 - Nunca grave senhas, chaves ou dados pessoais reais no código ou no brain.

@@ -1,13 +1,28 @@
 # Pendências
 
 ## Próximas
-- [ ] Abrir o PR da fase 0 e conferir a primeira execução da integração contínua
+- [ ] Abrir o PR da fase 1
+- [ ] Depois do merge da fase 1, abrir o PR de `chore/agentes-e-brain`
+- [ ] Conferir o resultado da integração contínua no GitHub
 - [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
 - [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
-- [ ] Fase 1 da história 0001: validações em `shared/core`, com cobertura de testes
 - [ ] Instalar Docker no computador de casa, antes da fase 2
 - [ ] Criar as credenciais de login com Google, antes da fase 5 (pede confirmação: recurso externo)
 - [ ] Criar os projetos no Supabase para homologação e produção (pede confirmação: recurso externo)
+
+## Cadastro (levantadas na fase 1)
+- [ ] Fase 2: o banco repetir a regra do nome (normalização, apóstrofos, caracteres invisíveis e limite de marcas) e os limites de cada parte do e-mail; o PostgreSQL não tem equivalente direto para parte disso
+- [ ] Fase 2: recusar senha comum, senha curta e e-mail inválido no servidor, mesmo com o Supabase Auth chamado direto (conferir como o Auth conta o tamanho)
+- [ ] Senha formada só por espaços é aceita: decidir se deve ser recusada
+- [ ] Restringir o nome ao alfabeto latino? Simplifica o banco e fecha o caso de um preenchedor invisível raro (U+16FE4)
+- [ ] Fase 3: a lista de senhas acrescenta cerca de 200 KB comprimidos ao download de quem usar o cadastro
+
+## Agentes e brain (D56 a D60)
+- [ ] Conferir quais regras de `brain/instrucoes/` devem reprovar a revisão
+- [ ] Testar o fluxo completo em uma história
+- [ ] Criar um hook que bloqueie a edição de `.env` e de migração aplicada (hoje é só regra escrita)
+- [ ] Verificar automaticamente os links e os caminhos citados no brain
+- [ ] Criar os `como-e` de migração, política de acesso, função e tela junto com o primeiro código de cada um
 
 ## Produto
 - [ ] Busca: em discussão (`docs/busca.md`)
@@ -34,7 +49,7 @@ Adiado pelo usuário. Até lá, somente dados fictícios.
 ## Técnicas
 - [ ] Ferramenta dos testes de política no banco
 - [ ] Atualização automática de dependências
-- [ ] Cobertura de testes das telas no SonarQube
+- [ ] Antes da fase 3: medir a cobertura fora de `shared/core`, com a meta de 100% (D59); no SonarQube, o código novo contaria como sem testes
 - [ ] O título em `frontend/mobile/index.html` repete o nome do produto, fora de `appName`
 - [ ] Verificar as dependências de `backend` no dependency-cruiser quando houver código
 

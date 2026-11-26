@@ -11,16 +11,16 @@
 | Site público e painel admin | Next.js 16 | sim |
 | App Android e iOS | Capacitor 8 + React + Vite | sim, sem as plataformas nativas |
 | Banco, login, arquivos | Supabase (PostgreSQL), região São Paulo | não |
-| Validação | Zod | não |
+| Validação | Zod | sim |
 | Estilos | Tailwind | não |
 | Formulários | React Hook Form | não |
 | Dados no frontend | TanStack Query | não |
 | Animação de interface | Motion (`motion/react`) | sim |
 | Animação de rolagem na landing page | GSAP com ScrollTrigger | não |
-| Testes de regras | Vitest | sim, sem testes ainda |
+| Testes de regras | Vitest | sim, com cobertura |
 | Testes de política no banco | ferramenta a escolher | não |
 | Testes de ponta a ponta | Playwright | não |
-| Integração contínua | GitHub Actions e SonarQube Cloud | workflow criado, ainda sem execução |
+| Integração contínua | GitHub Actions e SonarQube Cloud | workflow criado; SonarQube a configurar |
 | Monorepo | pnpm via corepack, Node 24 | sim |
 
 TypeScript fica na versão 6 porque o `typescript-eslint` ainda não aceita a 7.

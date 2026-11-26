@@ -3,7 +3,7 @@
 Vitrine de profissionais e serviços para Android, iOS e web, com lançamento em Minas Gerais. Profissionais cadastram profissões e serviços; clientes buscam e entram em contato.
 
 ## Situação
-Projeto base criado, com páginas iniciais no site e no app. Ainda não há banco, login nem testes escritos. A primeira funcionalidade é o [cadastro e login](docs/historias/0001-cadastro-e-login.md).
+Projeto base criado, com páginas iniciais no site e no app. As validações do cadastro estão prontas e testadas; ainda não há banco nem login. A primeira funcionalidade é o [cadastro e login](docs/historias/0001-cadastro-e-login.md).
 
 O que falta decidir e fazer: [pendências](brain/pendencias.md).
 
@@ -25,6 +25,7 @@ Requer Node 24.
 | `corepack pnpm dev:web` | Abre o site em desenvolvimento |
 | `corepack pnpm dev:mobile` | Abre o app no navegador |
 | `corepack pnpm check` | Roda todas as verificações |
+| `corepack pnpm test:coverage` | Roda os testes e mede a cobertura |
 | `corepack pnpm format` | Formata os arquivos |
 | `corepack pnpm build` | Gera as versões de produção |
 
