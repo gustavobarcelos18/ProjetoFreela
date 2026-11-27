@@ -56,3 +56,4 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 - [0019](solucoes/0019-opcoes-de-frases.md): busca em linhas e escolha das frases. Tags: design, início, frases, textos, lugares, busca
 - [0020](solucoes/0020-retirada-dos-paineis.md): imagem na abertura (em aberto) e retirada dos exemplos do demo. Tags: design, demo, abertura, imagem, frases, PR
 - [0021](solucoes/0021-tema-visual.md): tema visual em shared/ui. Tags: tema, Tailwind, cores, fontes, design
+- [0022](solucoes/0022-contraste.md): contraste do botão e do avatar. Tags: design, cores, contraste, acessibilidade, WCAG, tema

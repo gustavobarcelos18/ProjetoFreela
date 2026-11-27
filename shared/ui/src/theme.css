@@ -1,4 +1,4 @@
-/* Tema único do site e do app: visual aprovado (D62 a D65), tirado de docs/design/demo-v2.html. */
+/* Tema único do site e do app: visual aprovado (D62 a D65 e D70), tirado de docs/design/demo-v2.html. */
 @import 'tailwindcss';
 @import '@fontsource-variable/inter';
 
@@ -15,10 +15,10 @@
   --color-soft: #f5f5f7;
   --color-placeholder: #e8e8ed;
   --color-placeholder-foreground: #86868b;
-  --color-avatar-from: #8e8e93;
-  --color-avatar-to: #636366;
+  --color-avatar-from: #75757a;
+  --color-avatar-to: #55555a;
   --color-accent: #0071e3;
-  --color-accent-hover: #0077ed;
+  --color-accent-hover: #0068d1;
   --color-link: #0066cc;
   --color-success: #0f6b47;
   --color-founder: #85540a;

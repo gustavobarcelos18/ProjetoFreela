@@ -33,6 +33,7 @@ Os valores ficam nos tokens do início do arquivo.
 | Cores sem identidade | resolvido: aprovada a base neutra com azul. Recusadas antes: azul e amarelo, petróleo e coral, vinho e areia, grafite e laranja e a primeira aurora |
 | Estrutura genérica no início | resolvido: aprovada |
 | Remover a animação e deixar clean, estilo Apple | resolvido: aprovado |
+| Contraste do botão com o ponteiro em cima e das iniciais do avatar | resolvido: tons escurecidos (D70) |
 
 ## Frases
 Em aberto. O painel "Lugares das frases" foi retirado a pedido do usuário, sem escolha; o demo mostra todas as frases, como estavam.
