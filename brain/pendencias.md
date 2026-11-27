@@ -2,10 +2,10 @@
 
 ## Próximas
 - [x] PR da fase 1 e de `chore/agentes-e-brain` na `main`
-- [ ] Abrir e mesclar o PR de `docs/demo-visual`
+- [x] Abrir e mesclar o PR de `docs/demo-visual`
 - [ ] Conferir o resultado da integração contínua no GitHub
 - [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
-- [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
+- [x] Aprovar o modelo de dados (D69)
 - [ ] Instalar Docker no computador de casa, antes da fase 2
 - [ ] Criar as credenciais de login com Google, antes da fase 5 (pede confirmação: recurso externo)
 - [ ] Criar os projetos no Supabase para homologação e produção (pede confirmação: recurso externo)
@@ -13,8 +13,8 @@
 ## Cadastro (levantadas na fase 1)
 - [ ] Fase 2: o banco repetir a regra do nome (normalização, apóstrofos, caracteres invisíveis e limite de marcas) e os limites de cada parte do e-mail; o PostgreSQL não tem equivalente direto para parte disso
 - [ ] Fase 2: recusar senha comum, senha curta e e-mail inválido no servidor, mesmo com o Supabase Auth chamado direto (conferir como o Auth conta o tamanho)
-- [ ] Senha formada só por espaços é aceita: decidir se deve ser recusada
-- [ ] Restringir o nome ao alfabeto latino? Simplifica o banco e fecha o caso de um preenchedor invisível raro (U+16FE4)
+- [ ] Fase 2: recusar senha formada só por espaços (D67); hoje é aceita
+- [ ] Fase 2: restringir o nome ao alfabeto latino (D68), o que também fecha o caso de um preenchedor invisível raro (U+16FE4)
 - [ ] Fase 3: a lista de senhas acrescenta cerca de 200 KB comprimidos ao download de quem usar o cadastro
 
 ## Agentes e brain (D56 a D60)

@@ -28,7 +28,7 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 - [0001](../docs/historias/0001-cadastro-e-login.md): cadastro e login (aprovada, em fases)
 
 ## Documentos do produto
-- [modelo-de-dados.md](../docs/modelo-de-dados.md): tabelas e acessos (proposta)
+- [modelo-de-dados.md](../docs/modelo-de-dados.md): tabelas e acessos (aprovado, D69)
 - [busca.md](../docs/busca.md): busca (em discussão)
 - [design](../docs/design/README.md): visual aprovado (D62) e demo em HTML
 - [integracao-continua.md](../docs/integracao-continua.md): GitHub Actions e SonarQube

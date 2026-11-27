@@ -50,6 +50,8 @@ Cada fase termina em um PR (D47).
 
 Fase 1: validações prontas (`brain/solucoes/0009-validacoes-do-cadastro.md`).
 
+Modelo de dados aprovado (D69). A fase 2 também aplica a D67 e a D68 em `shared/core` e no banco.
+
 ## Testes
 - Vitest: validações.
 - Banco: políticas de acesso e restrições.

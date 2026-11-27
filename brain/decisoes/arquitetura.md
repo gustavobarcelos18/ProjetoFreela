@@ -16,3 +16,4 @@
 | D43 | 2026-11-26 | Sessão do site em cookies, com a integração do Supabase para Next.js | Páginas protegidas no servidor | Confirmada |
 | D44 | 2026-11-26 | Formato único de erro em `shared/api`, com mensagens em português | Telas consistentes | Confirmada |
 | D45 | 2026-11-26 | Todo campo é validado na tela e no servidor, com o banco como última barreira; ajusta a D32 | O site e o app acessam o Supabase direto, e a tela pode ser contornada | Confirmada |
+| D69 | 2026-11-27 | Aprovado o modelo de dados da história 0001 (`docs/modelo-de-dados.md`) | Escolha do usuário | Confirmada |

@@ -1,6 +1,6 @@
 # Modelo de dados
 
-Status: **proposta**, aguardando aprovação. Cobre somente a história 0001. Já confirmada: a regra de formato de `full_name` (D53).
+Status: **aprovado** em 2026-11-27 (D69). Cobre somente a história 0001. A regra de formato de `full_name` segue a D53 e a D68.
 
 E-mail, senha e confirmação ficam em `auth.users`, controlada pelo Supabase.
 
@@ -10,7 +10,7 @@ E-mail, senha e confirmação ficam em `auth.users`, controlada pelo Supabase.
 | Coluna | Tipo | Restrições |
 |---|---|---|
 | `id` | uuid | chave primária, referência a `auth.users` |
-| `full_name` | text | obrigatória; 3 a 120 caracteres; nome e sobrenome; só letras, espaço, hífen e apóstrofo |
+| `full_name` | text | obrigatória; 3 a 120 caracteres; nome e sobrenome; só letras do alfabeto latino, espaço, hífen e apóstrofo |
 | `status` | `account_status` | obrigatória; `active`, `suspended` ou `deleted`; começa em `active` |
 | `adult_declared_at` | timestamptz | vazia até a declaração |
 | `created_at`, `updated_at` | timestamptz | obrigatórias, preenchidas pelo banco |
@@ -59,5 +59,5 @@ Chave primária: `user_id` e `role`. Cliente e profissional não são papéis de
 ## Fica para depois
 CPF, telefone, perfil profissional e histórico de suspensões.
 
-## Nomes para o glossário
-Ao aprovar, registrar: `AccountStatus`, `TermsDocument`, `TermsAcceptance` e `AccessRole`.
+## Nomes
+`AccountStatus`, `TermsDocument`, `TermsAcceptance` e `AccessRole` estão no [glossário](../brain/glossario.md).
