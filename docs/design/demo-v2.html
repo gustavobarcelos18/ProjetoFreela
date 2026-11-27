@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ProjetoFreelancer: demo 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+    <style>
+      :root {
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+        --line: #d2d2d7;
+        --soft: #f5f5f7;
+        --placeholder: #e8e8ed;
+        --white: #ffffff;
+        --accent: #0071e3;
+        --accent-hover: #0077ed;
+        --link: #0066cc;
+        --ok: #0f6b47;
+        --founder: #85540a;
+        --zap: #0d7442;
+        --radius: 8px;
+        --radius-small: 6px;
+        --shadow: 0 2px 8px rgb(0 0 0 / 0.04), 0 12px 32px rgb(0 0 0 / 0.06);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--white);
+        color: var(--text);
+        font:
+          16px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          'Inter',
+          'Segoe UI',
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.022em;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: clamp(2.25rem, 5.2vw, 4rem);
+      }
+      h2 {
+        font-size: clamp(1.6rem, 3vw, 2.5rem);
+      }
+      h3 {
+        font-size: 1.1rem;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button,
+      input {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      svg.lucide {
+        width: 20px;
+        height: 20px;
+        flex: none;
+        stroke-width: 1.5;
+      }
+      .wrap {
+        width: min(1080px, 100% - 40px);
+        margin-inline: auto;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .between {
+        justify-content: space-between;
+      }
+      .muted {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      /* Cabeçalho */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgb(255 255 255 / 0.8);
+        backdrop-filter: saturate(180%) blur(20px);
+        -webkit-backdrop-filter: saturate(180%) blur(20px);
+        border-bottom: 1px solid rgb(0 0 0 / 0.08);
+      }
+      header .wrap {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        height: 56px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        font-size: 1.05rem;
+        letter-spacing: -0.02em;
+        margin-right: auto;
+      }
+      header nav {
+        display: flex;
+        gap: 28px;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      header nav a:hover {
+        color: var(--text);
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 48px;
+        padding: 0 22px;
+        border: 0;
+        border-radius: var(--radius-small);
+        background: var(--accent);
+        color: var(--white);
+        font-weight: 500;
+        font-size: 0.95rem;
+      }
+      .btn:hover {
+        background: var(--accent-hover);
+      }
+      .btn.quiet {
+        background: transparent;
+        color: var(--link);
+      }
+      .btn.quiet:hover {
+        background: var(--soft);
+      }
+      .btn.zap {
+        background: var(--zap);
+        min-height: 52px;
+        width: 100%;
+        font-size: 1rem;
+      }
+      .btn.small {
+        min-height: 34px;
+        padding: 0 14px;
+        font-size: 0.82rem;
+      }
+
+      /* Abertura */
+      .hero {
+        padding-block: 72px 88px;
+      }
+      .eyebrow {
+        margin-bottom: 14px;
+        color: var(--muted);
+        font-size: 1.05rem;
+        font-weight: 500;
+      }
+      .hero h1 {
+        font-size: clamp(2.75rem, 10vw, 7.5rem);
+        line-height: 0.98;
+        letter-spacing: -0.045em;
+      }
+      .hero .lead {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: clamp(1.1rem, 2vw, 1.35rem);
+        line-height: 1.45;
+      }
+      .tags {
+        gap: 8px 22px;
+        margin-top: 22px;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .tags a {
+        color: var(--link);
+      }
+      .tags a:hover {
+        text-decoration: underline;
+      }
+      .search {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto;
+        align-items: center;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 8px;
+        box-shadow: var(--shadow);
+      }
+      .search label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 2px 14px;
+        min-width: 0;
+      }
+      .search label + label {
+        border-left: 1px solid var(--line);
+      }
+      .search label > svg {
+        color: var(--muted);
+      }
+      .search label > span {
+        display: grid;
+        flex: 1;
+        min-width: 0;
+        font-size: 0.72rem;
+        color: var(--muted);
+      }
+      .search input {
+        width: 100%;
+        border: 0;
+        padding: 0;
+        background: transparent;
+        font-size: 1rem;
+        color: var(--text);
+      }
+      .search .btn {
+        padding-inline: 28px;
+      }
+      .search .city {
+        font-size: 1rem;
+        color: var(--text);
+      }
+
+      /* Fotos: a imagem cobre o fundo quando o arquivo existe */
+      .photo {
+        position: relative;
+        overflow: hidden;
+        background: var(--placeholder);
+        display: grid;
+        place-items: center;
+        color: #86868b;
+      }
+      .photo > svg.lucide {
+        width: 40px;
+        height: 40px;
+        stroke-width: 1;
+      }
+      .photo img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .avatar {
+        flex: none;
+        width: var(--size, 56px);
+        height: var(--size, 56px);
+        border-radius: 50%;
+        font-weight: 500;
+        font-size: calc(var(--size, 56px) * 0.34);
+        background: linear-gradient(#8e8e93, #636366);
+        color: var(--white);
+      }
+
+      /* Seções */
+      section.block {
+        padding-block: 96px;
+      }
+      section.soft {
+        background: var(--soft);
+      }
+      .heading {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: end;
+        gap: 16px;
+        margin-bottom: 40px;
+      }
+      .heading p {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      .heading.center {
+        justify-content: center;
+        text-align: center;
+      }
+      .more {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--link);
+        font-size: 0.95rem;
+      }
+      .more svg.lucide {
+        width: 16px;
+        height: 16px;
+      }
+      .grid {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+      }
+      .category {
+        display: grid;
+        justify-items: center;
+        gap: 14px;
+        padding: 30px 16px;
+        border-radius: var(--radius);
+        background: var(--soft);
+        text-align: center;
+      }
+      .category:hover {
+        background: var(--placeholder);
+      }
+      .category svg.lucide {
+        width: 30px;
+        height: 30px;
+        stroke-width: 1.25;
+      }
+      .category strong {
+        font-weight: 500;
+        line-height: 1.35;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        background: var(--white);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      a.card:hover {
+        box-shadow: var(--shadow);
+      }
+      .card > .photo {
+        aspect-ratio: 4 / 3;
+      }
+      .card .info {
+        padding: 18px;
+        display: grid;
+        gap: 12px;
+        flex: 1;
+        align-content: start;
+      }
+      .rating {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .rating svg.lucide {
+        width: 15px;
+        height: 15px;
+        fill: currentcolor;
+      }
+      .rating small {
+        font-weight: 400;
+        color: var(--muted);
+        font-size: inherit;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        color: var(--ok);
+      }
+      .badge svg.lucide {
+        width: 15px;
+        height: 15px;
+      }
+      .badge.founder {
+        color: var(--founder);
+      }
+      .badge.new {
+        color: var(--link);
+      }
+      .line {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+      .line svg.lucide {
+        width: 15px;
+        height: 15px;
+      }
+      .chip {
+        border-radius: var(--radius-small);
+        background: var(--soft);
+        padding: 4px 11px;
+        font-size: 0.82rem;
+      }
+      .step {
+        background: var(--soft);
+        border-radius: var(--radius);
+        padding: 32px;
+        display: grid;
+        gap: 12px;
+        align-content: start;
+      }
+      .step svg.lucide {
+        width: 32px;
+        height: 32px;
+        stroke-width: 1.25;
+        color: var(--accent);
+        margin-bottom: 12px;
+      }
+      .step p {
+        color: var(--muted);
+      }
+      .banner {
+        display: grid;
+        justify-items: center;
+        gap: 28px;
+        text-align: center;
+      }
+      .banner p {
+        margin: 14px auto 0;
+        max-width: 34rem;
+        font-size: 1.1rem;
+      }
+      section.invite {
+        background: var(--accent);
+        color: var(--white);
+      }
+      .invite .btn {
+        background: var(--white);
+        color: var(--link);
+      }
+      .invite .btn:hover {
+        background: var(--soft);
+      }
+      .invite :focus-visible {
+        outline-color: var(--white);
+      }
+      footer {
+        background: var(--soft);
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        padding-block: 28px 84px;
+        font-size: 0.8rem;
+      }
+
+      /* Busca */
+      .searchbar {
+        background: var(--soft);
+        padding-block: 20px;
+      }
+      .searchbar .search {
+        box-shadow: none;
+      }
+      .results {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 40px;
+        align-items: start;
+        padding-block: 48px 88px;
+      }
+      .results h1 {
+        font-size: 1.75rem;
+      }
+      .list {
+        display: grid;
+        gap: 18px;
+        margin-top: 28px;
+      }
+      .item {
+        flex-direction: row;
+        border: 1px solid var(--line);
+      }
+      .item > .photo {
+        width: 220px;
+        aspect-ratio: auto;
+        flex: none;
+      }
+      .item .info {
+        min-width: 0;
+        padding: 22px;
+      }
+      .panel {
+        border-radius: var(--radius);
+        padding: 24px;
+        display: grid;
+        gap: 14px;
+        background: var(--soft);
+      }
+      .panel .chip {
+        background: var(--white);
+      }
+      aside {
+        position: sticky;
+        top: 80px;
+        display: grid;
+        gap: 18px;
+      }
+
+      /* Perfil */
+      .crumbs {
+        padding-block: 20px;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+      .gallery {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: 210px 210px;
+        gap: 8px;
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      .gallery > :first-child {
+        grid-row: span 2;
+      }
+      .profile {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 340px;
+        gap: 56px;
+        align-items: start;
+        padding-block: 40px 88px;
+      }
+      .person {
+        display: flex;
+        gap: 22px;
+        align-items: center;
+      }
+      .person > div {
+        min-width: 0;
+        display: grid;
+        gap: 6px;
+      }
+      .person h1 {
+        font-size: 2.1rem;
+      }
+      .part {
+        border-top: 1px solid var(--line);
+        margin-top: 36px;
+        padding-top: 36px;
+        display: grid;
+        gap: 16px;
+      }
+      .part h2 {
+        font-size: 1.4rem;
+      }
+      .checks {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .checks li {
+        display: flex;
+        gap: 10px;
+        align-items: start;
+      }
+      .checks svg.lucide {
+        color: var(--ok);
+        margin-top: 2px;
+      }
+      .score {
+        font-size: 3.2rem;
+        font-weight: 600;
+        line-height: 1;
+        letter-spacing: -0.03em;
+      }
+      .review {
+        background: var(--soft);
+        border-radius: var(--radius);
+        padding: 22px;
+        display: grid;
+        gap: 10px;
+      }
+      .reply {
+        border-left: 2px solid var(--line);
+        padding-left: 14px;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      dialog {
+        border: 0;
+        border-radius: var(--radius);
+        padding: 32px;
+        width: min(400px, 100% - 32px);
+        color: var(--text);
+        box-shadow: 0 24px 64px rgb(0 0 0 / 0.2);
+      }
+      dialog::backdrop {
+        background: rgb(0 0 0 / 0.4);
+      }
+      dialog form {
+        display: grid;
+        gap: 14px;
+      }
+      dialog h2 {
+        font-size: 1.5rem;
+      }
+      dialog label {
+        display: grid;
+        gap: 4px;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+      dialog input {
+        min-height: 48px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-small);
+        padding: 0 14px;
+        font-size: 1rem;
+        color: var(--text);
+      }
+
+      .bottom-cta {
+        display: none;
+      }
+      @media (max-width: 960px) {
+        .bottom-cta {
+          display: block;
+          position: sticky;
+          bottom: 0;
+          z-index: 10;
+          padding: 12px 20px;
+          background: var(--white);
+          border-top: 1px solid var(--line);
+        }
+        .contact {
+          display: none;
+        }
+      }
+
+      /* Alternador da demo */
+      .switch {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 30;
+        display: flex;
+        gap: 2px;
+        padding: 3px;
+        border-radius: var(--radius);
+        background: var(--placeholder);
+        box-shadow: var(--shadow);
+      }
+      .switch a {
+        padding: 5px 14px;
+        border-radius: var(--radius-small);
+        font-size: 0.78rem;
+        font-weight: 500;
+      }
+      .switch a[aria-current='true'] {
+        background: var(--white);
+        box-shadow: 0 1px 4px rgb(0 0 0 / 0.12);
+      }
+      .phones {
+        min-height: 100vh;
+        background: var(--soft);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: start;
+        gap: 40px;
+        padding: 48px 20px 100px;
+      }
+      .phones figure {
+        margin: 0;
+        display: grid;
+        gap: 14px;
+        justify-items: center;
+        font-weight: 500;
+      }
+      .phones iframe {
+        width: 390px;
+        max-width: 100%;
+        height: 800px;
+        border: 10px solid var(--text);
+        border-radius: 48px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      @media (max-width: 960px) {
+        header nav {
+          display: none;
+        }
+        .results,
+        .profile {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .grid {
+          --cols: 2 !important;
+        }
+        aside {
+          position: static;
+        }
+        .profile {
+          gap: 32px;
+        }
+      }
+      @media (max-width: 640px) {
+        .hero {
+          padding-block: 56px 48px;
+        }
+        .search {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 4px;
+        }
+        .search label {
+          padding: 10px 12px;
+        }
+        .search label + label {
+          border-left: 0;
+          border-top: 1px solid var(--line);
+        }
+        section.block {
+          padding-block: 56px;
+        }
+        .grid {
+          --cols: 1 !important;
+        }
+        .grid.tight {
+          --cols: 2 !important;
+          gap: 12px;
+        }
+        .category {
+          padding: 22px 12px;
+        }
+        .item {
+          flex-direction: column;
+        }
+        .item > .photo {
+          width: 100%;
+          aspect-ratio: 16 / 9;
+        }
+        .gallery {
+          grid-template-columns: 1fr 1fr;
+          grid-template-rows: 220px 110px;
+        }
+        .gallery > :first-child {
+          grid-row: auto;
+          grid-column: span 2;
+        }
+        .person {
+          gap: 16px;
+        }
+        .person .avatar {
+          --size: 72px !important;
+        }
+        .person h1 {
+          font-size: 1.5rem;
+        }
+        .checks {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .header-cta,
+        .switch {
+          display: none;
+        }
+      }
+      /* Busca da abertura (D65) */
+      .finder {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+        align-items: end;
+        gap: 32px;
+        margin-top: 36px;
+      }
+      .finder input,
+      .city {
+        width: 100%;
+        min-width: 0;
+        border: 0;
+        padding: 0;
+        background: transparent;
+        text-align: left;
+      }
+      .finder input::placeholder {
+        color: #86868b;
+        opacity: 1;
+      }
+      .city {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .field {
+        display: grid;
+        align-content: center;
+        gap: 4px;
+        min-width: 0;
+        border-bottom: 2px solid var(--text);
+        padding-bottom: 8px;
+      }
+      .field:focus-within {
+        border-color: var(--accent);
+      }
+      .field > span {
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+      .finder input,
+      .finder .city {
+        min-height: 44px;
+        font-size: 1.6rem;
+        letter-spacing: -0.02em;
+      }
+      .finder .btn {
+        min-height: 56px;
+        padding-inline: 36px;
+      }
+
+      /* Escolha da cidade */
+      #cidades h2 {
+        margin-bottom: 16px;
+      }
+      #cidades input {
+        width: 100%;
+      }
+      #cidades ul {
+        height: min(300px, 40vh);
+        overflow-y: auto;
+        margin: 12px 0;
+        padding: 0;
+        list-style: none;
+      }
+      #cidades li button {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 44px;
+        align-items: center;
+        padding: 0 12px;
+        border: 0;
+        border-radius: var(--radius-small);
+        background: transparent;
+        text-align: left;
+      }
+      #cidades li button:hover,
+      #cidades li button[aria-current='true'] {
+        background: var(--soft);
+      }
+      #cidades li button[aria-current='true'] {
+        color: var(--link);
+        font-weight: 600;
+      }
+      #cidades li.empty {
+        padding: 12px;
+        color: var(--muted);
+      }
+      @media (max-width: 640px) {
+        .finder {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 20px;
+        }
+        #cidades {
+          width: 100%;
+          max-width: 100%;
+          margin-bottom: 0;
+          padding: 24px 20px;
+          border-radius: var(--radius) var(--radius) 0 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <dialog id="login">
+      <form method="dialog">
+        <h2 id="login-title"></h2>
+        <p class="muted">Buscar é livre. Para chamar ou anunciar, entre na sua conta.</p>
+        <label
+          >E-mail<input type="email" placeholder="voce@exemplo.com" autocomplete="off"
+        /></label>
+        <label>Senha<input type="password" autocomplete="off" /></label>
+        <button class="btn" value="ok">Entrar</button>
+        <button class="btn quiet" value="cancel">Agora não</button>
+        <p class="muted">Demonstração: nada é enviado.</p>
+      </form>
+    </dialog>
+
+    <dialog id="cidades" aria-labelledby="cidades-titulo">
+      <h2 id="cidades-titulo">Onde é o serviço?</h2>
+      <input
+        type="search"
+        aria-label="Nome da cidade"
+        placeholder="Digite o nome da cidade"
+        autocomplete="off"
+      />
+      <ul></ul>
+      <form method="dialog"><button class="btn quiet">Fechar</button></form>
+    </dialog>
+
+    <script>
+      'use strict';
+      const APP_NAME = 'ProjetoFreelancer';
+
+      // Pessoas, notas e avaliações fictícias.
+      const PROS = [
+        {
+          id: 'marina',
+          name: 'Marina Duarte',
+          job: 'Pintora',
+          city: 'Contagem',
+          icon: 'paint-roller',
+          rating: '4,9',
+          reviews: 32,
+          founder: true,
+          services: ['Pintura interna', 'Textura', 'Fachada'],
+          checked: 'Identidade conferida',
+          about:
+            'Pinto casas e salas comerciais há 9 anos. Protejo móveis e piso, combino o prazo antes de começar e entrego o lugar limpo.',
+          areas: ['Contagem', 'Belo Horizonte', 'Betim', 'Ibirité'],
+        },
+        {
+          id: 'joao',
+          name: 'João Ferraz',
+          job: 'Eletricista',
+          city: 'Belo Horizonte',
+          icon: 'zap',
+          rating: '4,7',
+          reviews: 18,
+          services: ['Quadro de luz', 'Chuveiro', 'Tomadas'],
+          checked: 'Identidade conferida',
+          about:
+            'Instalações e reparos residenciais. Explico o problema antes de trocar qualquer peça.',
+          areas: ['Belo Horizonte', 'Nova Lima', 'Sabará'],
+        },
+        {
+          id: 'rosa',
+          name: 'Rosa Nogueira',
+          job: 'Diarista',
+          city: 'Betim',
+          icon: 'sparkles',
+          reviews: 0,
+          founder: true,
+          services: ['Faxina completa', 'Passar roupa'],
+          checked: 'Identidade conferida',
+          about: 'Faxina de casa e apartamento, de segunda a sábado.',
+          areas: ['Betim', 'Contagem'],
+        },
+        {
+          id: 'carla',
+          name: 'Carla Menezes',
+          job: 'Engenheira civil',
+          city: 'Nova Lima',
+          icon: 'hard-hat',
+          rating: '5,0',
+          reviews: 6,
+          services: ['Laudo técnico', 'Vistoria', 'Obra'],
+          checked: 'CREA conferido',
+          about: 'Laudos, vistorias e acompanhamento de obras residenciais.',
+          areas: ['Nova Lima', 'Belo Horizonte', 'Brumadinho'],
+        },
+      ];
+
+      const CATEGORIES = [
+        ['paint-roller', 'Pintura'],
+        ['zap', 'Elétrica'],
+        ['wrench', 'Encanamento'],
+        ['hammer', 'Obra e reforma'],
+        ['sparkles', 'Limpeza'],
+        ['sprout', 'Jardinagem'],
+        ['car', 'Transporte'],
+        ['ruler', 'Engenharia'],
+      ];
+
+      const icon = (name) => `<i data-lucide="${name}"></i>`;
+      const photo = (file, pro, extra = '', label = '') =>
+        `<div class="photo ${extra}">${label || icon(pro.icon)}<img src="fotos/${file}.jpg" alt="" onerror="this.remove()" /></div>`;
+      const avatar = (pro, size) =>
+        `<div class="photo avatar" style="--size:${size}px">${pro.name
+          .split(' ')
+          .map((part) => part[0])
+          .join('')}<img src="fotos/${pro.id}-rosto.jpg" alt="" onerror="this.remove()" /></div>`;
+      const rating = (pro) =>
+        pro.reviews
+          ? `<span class="rating">${icon('star')}${pro.rating}<small>(${pro.reviews})</small></span>`
+          : '<span class="badge new">Novo por aqui</span>';
+      const badges = (pro) =>
+        `<span class="badge">${icon('badge-check')}Verificado</span>${pro.founder ? `<span class="badge founder">${icon('award')}Fundador</span>` : ''}`;
+      const chips = (list) => list.map((item) => `<span class="chip">${item}</span>`).join('');
+      const place = (text) => `<span class="line">${icon('map-pin')}${text}</span>`;
+
+      const card = (pro) => `<a class="card" href="#perfil-${pro.id}">
+        ${photo(`${pro.id}-1`, pro)}
+        <div class="info">
+          <div class="row between"><div class="row">${badges(pro)}</div></div>
+          <div class="row" style="flex-wrap:nowrap">${avatar(pro, 46)}<div><h3>${pro.name}</h3><p class="muted">${pro.job}</p></div></div>
+          <div class="row between">${rating(pro)}${place(pro.city)}</div>
+        </div>
+      </a>`;
+
+      const item = (pro) => `<a class="card item" href="#perfil-${pro.id}">
+        ${photo(`${pro.id}-1`, pro)}
+        <div class="info">
+          <div class="row between"><div class="row">${badges(pro)}</div>${rating(pro)}</div>
+          <div class="row" style="flex-wrap:nowrap">${avatar(pro, 52)}<div><h3>${pro.name}</h3><p class="muted">${pro.job} · mora em ${pro.city}</p></div></div>
+          <div class="row">${chips(pro.services)}</div>
+          <div class="row between"><span class="line">${icon('shield-check')}${pro.checked}</span><span class="more">Ver perfil ${icon('arrow-right')}</span></div>
+        </div>
+      </a>`;
+
+      // Parte das cidades de Minas Gerais, para a demonstração.
+      const CITIES = [
+        'Belo Horizonte',
+        'Betim',
+        'Brumadinho',
+        'Contagem',
+        'Divinópolis',
+        'Governador Valadares',
+        'Ibirité',
+        'Ipatinga',
+        'Itabira',
+        'Juiz de Fora',
+        'Lavras',
+        'Montes Claros',
+        'Nova Lima',
+        'Ouro Preto',
+        'Passos',
+        'Patos de Minas',
+        'Poços de Caldas',
+        'Pouso Alegre',
+        'Ribeirão das Neves',
+        'Sabará',
+        'Santa Luzia',
+        'Sete Lagoas',
+        'Teófilo Otoni',
+        'Uberaba',
+        'Uberlândia',
+        'Varginha',
+        'Viçosa',
+      ];
+      let city = 'Contagem';
+
+      const cityName = () => `<span data-city>${city}</span>`;
+      const cityButton = () =>
+        `<button type="button" class="city" data-city-open aria-haspopup="dialog">${cityName()}${icon('chevron-down')}</button>`;
+
+      // Barra compacta da página de resultados.
+      const search = () => `<form class="search" data-search>
+        <label>${icon('search')}<span>Serviço<input value="Pintura" autocomplete="off" /></span></label>
+        <label>${icon('map-pin')}<span>Cidade${cityButton()}</span></label>
+        <button class="btn">Buscar</button>
+      </form>`;
+
+      // Busca da abertura: campos grandes sublinhados.
+      const finder = () => `<form class="finder" data-search>
+        <label class="field"><span>Serviço</span><input placeholder="Pintura, elétrica…" autocomplete="off" /></label>
+        <div class="field"><span>Cidade</span>${cityButton()}</div>
+        <button class="btn">Buscar</button>
+      </form>`;
+
+      const plain = (text) =>
+        text
+          .normalize('NFD')
+          .replace(/\p{Diacritic}/gu, '')
+          .toLowerCase();
+
+      function listCities(term = '') {
+        const found = CITIES.filter((name) => plain(name).includes(plain(term.trim())));
+        document.querySelector('#cidades ul').innerHTML = found.length
+          ? found
+              .map(
+                (name) =>
+                  `<li><button type="button" data-pick aria-current="${name === city}">${name}</button></li>`,
+              )
+              .join('')
+          : '<li class="empty">Nenhuma cidade encontrada.</li>';
+      }
+
+      function chooseCity(name) {
+        city = name;
+        document.querySelectorAll('[data-city]').forEach((node) => (node.textContent = name));
+      }
+
+      const topbar = () => `<header><div class="wrap">
+        <a class="logo" href="#inicio">${icon('hand-helping')}${APP_NAME}</a>
+        <nav><a href="#busca">Encontrar profissional</a><a href="#inicio">Como funciona</a></nav>
+        <button type="button" class="btn small quiet header-cta" data-login="Anunciar serviço">Anunciar serviço</button>
+        <button type="button" class="btn small" data-login="Entrar">Entrar</button>
+      </div></header>`;
+
+      const footer = () =>
+        `<footer><div class="wrap row between"><span>${APP_NAME}</span><span>Demonstração com pessoas, notas e avaliações fictícias.</span><span>Termos · Privacidade</span></div></footer>`;
+
+      const heading = (content) =>
+        content ? `<div class="heading center"><div>${content}</div></div>` : '';
+
+      const PAGES = {
+        inicio: () => `
+          <div class="hero"><div class="wrap">
+            <p class="eyebrow">Em todas as cidades de Minas Gerais</p>
+            <h1>Quem resolve,<br />perto de você.</h1>
+            <p class="lead">Encontre profissionais com documento conferido, veja os trabalhos e chame direto no WhatsApp.</p>
+            ${finder()}
+            <div class="row tags">Por exemplo <a href="#busca">Pintor</a><a href="#busca">Eletricista</a><a href="#busca">Diarista</a></div>
+          </div></div>
+          <section class="block"><div class="wrap">
+            ${heading('<h2>Do que você precisa?</h2><p>Escolha uma área para ver quem atende na sua cidade.</p>')}
+            <div class="grid tight">${CATEGORIES.map(([name, label]) => `<a class="category" href="#busca">${icon(name)}<strong>${label}</strong></a>`).join('')}</div>
+          </div></section>
+          <section class="block soft"><div class="wrap">
+            <div class="heading"><div><h2>Profissionais perto de ${cityName()}</h2><p>Documento conferido antes de aparecer na busca.</p></div><a class="more" href="#busca">Ver todos ${icon('arrow-right')}</a></div>
+            <div class="grid">${PROS.map(card).join('')}</div>
+          </div></section>
+          <section class="block"><div class="wrap">
+            ${heading('<h2>Da busca ao serviço em três passos</h2>')}
+            <div class="grid" style="--cols:3">
+              ${[
+                [
+                  'search',
+                  '1. Busque',
+                  'Informe o serviço e a cidade. Não precisa criar conta para olhar.',
+                ],
+                [
+                  'shield-check',
+                  '2. Compare',
+                  'Veja o que foi conferido, as fotos dos trabalhos e as avaliações.',
+                ],
+                ['message-circle', '3. Chame', 'Entre na sua conta e fale direto pelo WhatsApp.'],
+              ]
+                .map(
+                  ([name, title, text]) =>
+                    `<div class="step">${icon(name)}<h3>${title}</h3><p>${text}</p></div>`,
+                )
+                .join('')}
+            </div>
+          </div></section>
+          <section class="block invite"><div class="wrap"><div class="banner">
+            <div><h2>Você presta serviço?</h2><p>Crie seu perfil de graça e seja encontrado na sua região. Os primeiros cadastros ganham o selo Fundador.</p></div>
+            <button type="button" class="btn" data-login="Criar meu perfil">Criar meu perfil ${icon('arrow-right')}</button>
+          </div></div></section>
+          ${footer()}`,
+
+        busca: () => `
+          <div class="searchbar"><div class="wrap">${search()}</div></div>
+          <div class="wrap results">
+            <main>
+              <h1>Profissionais em ${cityName()} e região</h1>
+              <p class="muted">Ordem: nota, perfil completo e rodízio.</p>
+              <div class="list">${PROS.map(item).join('')}</div>
+            </main>
+            <aside>
+              <div class="panel"><span class="line" style="color:var(--ok)">${icon('shield-check')}<strong>Todos verificados</strong></span><p>Cada pessoa desta lista teve o documento conferido para a profissão que anuncia.</p><p class="muted">A conferência não é garantia do serviço. Combine preço e prazo antes.</p></div>
+              <div class="panel"><h3>Cidades vizinhas</h3><div class="row">${chips(['Belo Horizonte', 'Betim', 'Ibirité', 'Ribeirão das Neves'])}</div></div>
+            </aside>
+          </div>
+          ${footer()}`,
+
+        perfil: (id) => {
+          const pro = PROS.find((entry) => entry.id === id) || PROS[0];
+          const button = `<button type="button" class="btn zap" data-login="Entre para chamar">${icon('message-circle')}Chamar no WhatsApp</button>`;
+          return `
+          <div class="wrap">
+            <div class="crumbs"><a href="#inicio">Início</a> / <a href="#busca">${pro.job} em ${pro.city}</a> / ${pro.name}</div>
+            <div class="gallery">${[1, 2, 3].map((n) => photo(`${pro.id}-${n}`, pro)).join('')}</div>
+            <div class="profile">
+              <main>
+                <div class="person">${avatar(pro, 104)}<div><h1>${pro.name}</h1><p>${pro.job} · mora em ${pro.city}</p><div class="row">${rating(pro)}${badges(pro)}</div></div></div>
+                <div class="part"><h2>Sobre</h2><p>${pro.about}</p></div>
+                <div class="part"><h2>Serviços</h2><ul class="checks">${pro.services.map((name) => `<li>${icon('check')}${name}</li>`).join('')}</ul></div>
+                <div class="part"><h2>O que conferimos</h2><ul class="checks"><li>${icon('badge-check')}${pro.checked}</li><li>${icon('badge-check')}Selfie comparada com o documento</li></ul></div>
+                <div class="part"><h2>Onde atende</h2><div class="row">${chips(pro.areas)}</div></div>
+                <div class="part"><h2>Avaliações</h2>${
+                  pro.reviews
+                    ? `<div class="row"><span class="score">${pro.rating}</span><div><strong>${pro.reviews} avaliações</strong><p class="muted">Só avalia quem chamou pela plataforma.</p></div></div>
+                      <div class="review"><div class="row between"><strong>Lúcia P.</strong><span class="muted">outubro de 2026</span></div><p>Chegou no horário, fez o que combinou e deixou tudo limpo.</p><p class="reply"><strong>${pro.name.split(' ')[0]} respondeu:</strong> agradeço a confiança!</p></div>`
+                    : `<p>Ainda sem avaliações. <span>Só avalia quem chamou pela plataforma.</span></p>`
+                }</div>
+              </main>
+              <aside><div class="panel contact"><h3>Fale com ${pro.name.split(' ')[0]}</h3><p class="muted">Combine valor, prazo e garantia direto na conversa.</p>${button}<span class="line">${icon('lock')}Para chamar, entre na sua conta.</span></div></aside>
+            </div>
+          </div>
+          ${footer()}
+          <div class="bottom-cta">${button}</div>`;
+        },
+      };
+
+      const embedded = window.self !== window.top;
+
+      function render() {
+        const [page, id] = (location.hash.slice(1) || 'inicio').split('-');
+        const app = document.getElementById('app');
+        const toggle = embedded
+          ? ''
+          : `<nav class="switch" aria-label="Largura da demonstração"><a href="#inicio" aria-current="${page !== 'celular'}">Computador</a><a href="#celular" aria-current="${page === 'celular'}">Celular</a></nav>`;
+        if (page === 'celular' && !embedded) {
+          app.innerHTML = `<div class="phones">${[
+            ['inicio', 'Início'],
+            ['busca', 'Busca'],
+            ['perfil-marina', 'Perfil'],
+          ]
+            .map(
+              ([hash, label]) =>
+                `<figure><iframe title="${label}" src="demo-v2.html#${hash}"></iframe>${label}</figure>`,
+            )
+            .join('')}</div>${toggle}`;
+        } else {
+          app.innerHTML = topbar() + (PAGES[page] || PAGES.inicio)(id) + toggle;
+        }
+        window.lucide?.createIcons();
+        scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const trigger = event.target.closest('[data-login]');
+        if (!trigger) return;
+        document.getElementById('login-title').textContent = trigger.dataset.login;
+        document.getElementById('login').showModal();
+      });
+      document.addEventListener('submit', (event) => {
+        if (!event.target.matches('[data-search]')) return;
+        event.preventDefault();
+        location.hash = 'busca';
+      });
+      document.addEventListener('click', (event) => {
+        const dialog = document.getElementById('cidades');
+        if (event.target.closest('[data-city-open]')) {
+          const field = dialog.querySelector('input');
+          field.value = '';
+          listCities();
+          dialog.showModal();
+          field.focus();
+        }
+        const pick = event.target.closest('[data-pick]');
+        if (pick) {
+          chooseCity(pick.textContent);
+          dialog.close();
+        }
+      });
+      document
+        .querySelector('#cidades input')
+        .addEventListener('input', ({ target }) => listCities(target.value));
+      addEventListener('hashchange', () => render());
+      render();
+    </script>
+  </body>
+</html>

@@ -1,8 +1,8 @@
 # Pendências
 
 ## Próximas
-- [ ] Abrir o PR da fase 1
-- [ ] Depois do merge da fase 1, abrir o PR de `chore/agentes-e-brain`
+- [x] PR da fase 1 e de `chore/agentes-e-brain` na `main`
+- [ ] Abrir e mesclar o PR de `docs/demo-visual`
 - [ ] Conferir o resultado da integração contínua no GitHub
 - [ ] Configurar o SonarQube Cloud (`docs/integracao-continua.md`)
 - [ ] Aprovar o modelo de dados (`docs/modelo-de-dados.md`)
@@ -54,8 +54,17 @@ Adiado pelo usuário. Até lá, somente dados fictícios.
 - [ ] Verificar as dependências de `backend` no dependency-cruiser quando houver código
 
 ## Antes da landing page
-- [ ] Nome, domínio, logo e cores
-- [ ] Referências de visual
+- [ ] Nome, domínio e logo (cores decididas na D62)
+- [x] Referências de visual (`docs/design/README.md`)
+- [x] Aprovar a direção visual (D62, `docs/design/README.md`)
+- [x] Cores: azul atual e faixa de convite (D63)
+- [x] Abertura do início: Editorial (D64)
+- [x] Área de busca e de cidade: Linhas (D65)
+- [ ] Escolher os lugares das frases (o painel de opções saiu do demo; `docs/design/README.md`)
+- [ ] Imagem ilustrativa na abertura: mostrar no demo as opções de posição e tipo (imagem gerada por IA)
+- [ ] Depois dos lugares, escrever as frases, uma tela por vez, começando pelo início
+- [ ] Antes das telas da fase 3: levar os valores do visual aprovado ao tema de `shared/ui`
+- [ ] Conseguir fotos de uso permitido para o demo (`docs/design/fotos/README.md`)
 
 ## Antes do app
 - [ ] `appId` definitivo

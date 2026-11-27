@@ -29,6 +29,8 @@ Antes de alterar `backend/`, `frontend/` ou `shared/`, leia as instruções da �
 
 ## Regras fixas
 
+- Dúvida é perguntada ao usuário, para alinhar as expectativas; não escolher por ele em silêncio (D61). Consulte antes o brain e o código e pergunte o que continuar em aberto, de forma objetiva e com opções. Agente que não fala com o usuário devolve a dúvida a quem o acionou.
+- Exemplo visual para o usuário escolher é mostrado no demo (`docs/design/README.md`) (D66).
 - Siga `brain/arquitetura.md` e `brain/padroes.md`.
 - Todo bug corrigido que pode voltar ganha um teste automatizado (`brain/padroes/testes.md`).
 - Use os nomes de `brain/glossario.md`. Termo novo entra lá antes de ir para o código.

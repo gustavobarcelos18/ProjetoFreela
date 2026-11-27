@@ -30,6 +30,7 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 ## Documentos do produto
 - [modelo-de-dados.md](../docs/modelo-de-dados.md): tabelas e acessos (proposta)
 - [busca.md](../docs/busca.md): busca (em discussão)
+- [design](../docs/design/README.md): visual aprovado (D62) e demo em HTML
 - [integracao-continua.md](../docs/integracao-continua.md): GitHub Actions e SonarQube
 - [estrutura-ia.md](../docs/estrutura-ia.md): agentes e atalhos
 
@@ -44,3 +45,13 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 - [0008](solucoes/0008-divisao-dos-documentos.md): divisão e preenchimento dos documentos. Tags: documentação, brain, índice, README, tokens
 - [0009](solucoes/0009-validacoes-do-cadastro.md): validações do cadastro. Tags: cadastro, validação, Zod, senha, e-mail, Vitest, SonarQube
 - [0010](solucoes/0010-agentes-e-brain-detalhados.md): agentes e brain detalhados. Tags: agentes, TDD, revisão, como-e, regras, documentação, modelos
+- [0011](solucoes/0011-demo-visual.md): demo visual do produto. Tags: design, cores, fontes, cartões, telas, perfis, HTML
+- [0012](solucoes/0012-demo-identidade.md): demo com identidade própria (recusado). Tags: design, identidade, placas, telas, HTML, dúvidas
+- [0013](solucoes/0013-ajustes-demo-2.md): ajustes no demo 2. Tags: design, demo, cantos, cores, início, HTML
+- [0014](solucoes/0014-fundo-animado.md): fundo animado na abertura do demo (substituída por 0015). Tags: animação, canvas, aurora, cores, início
+- [0015](solucoes/0015-demo-clean.md): demo em estilo clean, sem animação. Tags: design, clean, Apple, cores, fontes, HTML
+- [0016](solucoes/0016-opcoes-de-cor.md): opções de azul e de cor no demo. Tags: design, cores, azul, categorias, opções
+- [0017](solucoes/0017-opcoes-de-abertura.md): opções de abertura do início no demo. Tags: design, início, abertura, frase, busca
+- [0018](solucoes/0018-opcoes-de-busca.md): opções de busca e escolha de cidade no demo. Tags: design, busca, cidade, filtro, janela
+- [0019](solucoes/0019-opcoes-de-frases.md): busca em linhas e escolha das frases. Tags: design, início, frases, textos, lugares, busca
+- [0020](solucoes/0020-retirada-dos-paineis.md): imagem na abertura (em aberto) e retirada dos exemplos do demo. Tags: design, demo, abertura, imagem, frases, PR

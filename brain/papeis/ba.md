@@ -32,7 +32,7 @@ Antes de começar, ler `AGENTS.md`, `brain/INDEX.md`, `brain/glossario.md` e as 
 
 ## Proposta de visual
 Quando propuser ou validar o visual de uma tela:
-1. Seguir o tema de `shared/ui/src/theme.ts` e os componentes de `brain/catalogo.md`. O que o tema ainda não define (cores, fontes, logo) entra como provisório e identificado.
+1. Seguir o tema de `shared/ui/src/theme.ts` e os componentes de `brain/catalogo.md`. Cores, fontes e cantos que o tema ainda não define vêm do visual aprovado (D62, `docs/design/README.md`); o logo entra como provisório e identificado.
 2. Salvar em `docs/historias/NNNN-visual.html`, pensado primeiro para o celular, com os estados carregando, vazio, erro e sucesso.
 3. Não considerar o layout aprovado sem o "sim" do usuário.
 
