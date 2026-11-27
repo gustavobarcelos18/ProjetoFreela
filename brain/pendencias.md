@@ -64,7 +64,7 @@ Adiado pelo usuário. Até lá, somente dados fictícios.
 - [ ] Imagem ilustrativa na abertura: mostrar no demo as opções de posição e tipo (imagem gerada por IA)
 - [ ] Depois dos lugares, escrever as frases, uma tela por vez, começando pelo início
 - [x] Levar os valores do visual aprovado ao tema de `shared/ui` (0021)
-- [ ] Contraste abaixo de 4,5 (WCAG AA) em cores aprovadas: texto branco no azul com o ponteiro em cima (4,32) e nas iniciais sobre o topo do avatar (3,26)
+- [ ] Contraste abaixo de 4,5 (WCAG AA) em cores aprovadas: texto branco no azul com o ponteiro em cima (4,32) e nas iniciais sobre o topo do avatar (3,26). Decidido escurecer as duas; falta escolher os tons no demo
 - [ ] Conseguir fotos de uso permitido para o demo (`docs/design/fotos/README.md`)
 
 ## Antes do app
