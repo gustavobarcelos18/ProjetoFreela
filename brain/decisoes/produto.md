@@ -23,3 +23,7 @@
 | D31 | 2026-11-26 | Telefone liberado somente pelo botão de contato | Dificultar cópia em massa | Confirmada |
 | D48 | 2026-11-26 | O profissional delimita a área de atendimento, independente da cidade onde mora | Atender cidades vizinhas | Confirmada |
 | D49 | 2026-11-26 | Documentos analisados primeiro por automação ou IA; em caso de dúvida, por um admin; ajusta a D13 e a D29 | Reduzir trabalho manual | Confirmada (ferramenta em aberto) |
+| D62 | 2026-11-27 | Visual clean, no estilo Apple: base neutra com um azul, cantos discretos, sem botões em pílula e sem animação ao fundo | Escolha do usuário | Confirmada (referência em `docs/design/README.md`; nome, logo e textos em aberto) |
+| D63 | 2026-11-27 | Mantido o azul atual e acrescentada a faixa azul no convite ao profissional; complementa a D62 | Escolha do usuário entre quatro azuis e quatro acréscimos de cor | Confirmada |
+| D64 | 2026-11-27 | Abertura do início no modelo Editorial: frase grande à esquerda, linha divisória e busca na largura toda | Escolha do usuário entre quatro modelos | Confirmada (área de busca definida na D65) |
+| D65 | 2026-11-27 | Busca da abertura no modelo Linhas: campos grandes sublinhados, sem caixa; cidade escolhida em janela com digitação, também na página de resultados | Escolha do usuário entre quatro modelos | Confirmada |

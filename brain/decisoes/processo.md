@@ -18,3 +18,5 @@
 | D58 | 2026-11-26 | O brain tem o mesmo cuidado dos agentes: regras numeradas por área, com fonte e verificação; padrões em `brain/como-e/`; padrão de documentação | Pedido do usuário, para codificar de forma limpa | Confirmada (a classificação das regras [B] pode ser ajustada) |
 | D59 | 2026-11-26 | Meta de cobertura máxima: 100% de linhas, ramos, funções e instruções, exigida pelo `check` | Pedido do usuário | Confirmada (regras em `brain/padroes/testes.md`) |
 | D60 | 2026-11-26 | O revisor aprova os testes e o contrato antes do dev, além de revisar a entrega; complementa a D56 | Um teste mal interpretado viraria código errado | Confirmada (regras em `brain/papeis/`) |
+| D61 | 2026-11-27 | Toda dúvida é perguntada ao usuário, para alinhar as expectativas | Pedido do usuário | Confirmada (regra em `AGENTS.md`) |
+| D66 | 2026-11-27 | Exemplos visuais para escolha são mostrados no demo | Pedido do usuário | Confirmada (regra em `AGENTS.md`) |
