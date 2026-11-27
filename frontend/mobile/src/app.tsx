@@ -3,10 +3,10 @@ import { SlideUp } from '@app/ui';
 
 export function App() {
   return (
-    <main>
+    <main className="mx-auto max-w-page px-5 py-14">
       <SlideUp>
         <h1>{appName}</h1>
-        <p>Aplicativo em construção.</p>
+        <p className="text-lead text-muted">Aplicativo em construção.</p>
       </SlideUp>
     </main>
   );

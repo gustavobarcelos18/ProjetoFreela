@@ -1,4 +1,5 @@
 import { appName } from '@app/core';
+import '@app/ui/theme.css';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 

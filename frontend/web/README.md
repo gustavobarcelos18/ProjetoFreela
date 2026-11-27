@@ -21,6 +21,7 @@ Rodar na raiz do projeto.
 | `app/layout.tsx` | Estrutura comum, título, descrição e idioma `pt-BR` |
 | `app/page.tsx` | Página inicial |
 | `next.config.ts` | Compila os pacotes de `shared/` junto com o site |
+| `postcss.config.mjs` | Liga o Tailwind |
 
 ## Planejado
 - Endereços `/mg/cidade/profissao` e `/profissional/nome` (D35).

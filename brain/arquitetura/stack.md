@@ -12,7 +12,8 @@
 | App Android e iOS | Capacitor 8 + React + Vite | sim, sem as plataformas nativas |
 | Banco, login, arquivos | Supabase (PostgreSQL), região São Paulo | não |
 | Validação | Zod | sim |
-| Estilos | Tailwind | não |
+| Estilos | Tailwind 4, com o tema em `shared/ui` | sim |
+| Fonte | Inter, embutida (`@fontsource-variable/inter`); nos aparelhos Apple, a do sistema | sim |
 | Formulários | React Hook Form | não |
 | Dados no frontend | TanStack Query | não |
 | Animação de interface | Motion (`motion/react`) | sim |

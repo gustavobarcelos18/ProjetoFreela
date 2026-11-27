@@ -59,6 +59,6 @@ O usuário citou uma página que fez e de que gostou, [Talent Valley](https://ta
 Cadastro, CPF, avaliação, área do profissional, administrador e os estados de carregando, vazio e erro.
 
 ## Ao construir as telas
-- Levar os tokens ao tema único de `shared/ui` (regra F07), com Tailwind (D34).
-- Embutir fontes e ícones no site e no app.
+- Usar o tema de [theme.css](../../shared/ui/src/theme.css), que já tem os tokens e a fonte embutida (regra F07).
+- Embutir também os ícones no site e no app.
 - Refazer as telas como componentes: o HTML do demo é referência visual, não código para copiar.

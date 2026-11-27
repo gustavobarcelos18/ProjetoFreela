@@ -63,7 +63,8 @@ Adiado pelo usuário. Até lá, somente dados fictícios.
 - [ ] Escolher os lugares das frases (o painel de opções saiu do demo; `docs/design/README.md`)
 - [ ] Imagem ilustrativa na abertura: mostrar no demo as opções de posição e tipo (imagem gerada por IA)
 - [ ] Depois dos lugares, escrever as frases, uma tela por vez, começando pelo início
-- [ ] Antes das telas da fase 3: levar os valores do visual aprovado ao tema de `shared/ui`
+- [x] Levar os valores do visual aprovado ao tema de `shared/ui` (0021)
+- [ ] Contraste abaixo de 4,5 (WCAG AA) em cores aprovadas: texto branco no azul com o ponteiro em cima (4,32) e nas iniciais sobre o topo do avatar (3,26)
 - [ ] Conseguir fotos de uso permitido para o demo (`docs/design/fotos/README.md`)
 
 ## Antes do app
