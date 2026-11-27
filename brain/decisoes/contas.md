@@ -11,3 +11,5 @@
 | D53 | 2026-11-26 | Nome com 3 a 120 caracteres, nome e sobrenome, somente letras, espaço, hífen e apóstrofo | Escolha do usuário | Confirmada |
 | D54 | 2026-11-26 | Senhas comuns recusadas pela lista de uma biblioteca; complementa a D39 | Escolha do usuário | Confirmada |
 | D55 | 2026-11-26 | A lista de senhas comuns é complementada com senhas brasileiras mantidas no projeto; complementa a D54 | Pedido do usuário | Confirmada |
+| D67 | 2026-11-27 | Senha formada só por espaços é recusada; complementa a D39 | Escolha do usuário | Confirmada (a implementar na fase 2) |
+| D68 | 2026-11-27 | O nome aceita somente o alfabeto latino, com acentos; ajusta a D53 | Simplificar as regras no banco | Confirmada (a implementar na fase 2) |

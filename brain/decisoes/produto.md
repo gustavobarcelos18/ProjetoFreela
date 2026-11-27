@@ -27,3 +27,4 @@
 | D63 | 2026-11-27 | Mantido o azul atual e acrescentada a faixa azul no convite ao profissional; complementa a D62 | Escolha do usuário entre quatro azuis e quatro acréscimos de cor | Confirmada |
 | D64 | 2026-11-27 | Abertura do início no modelo Editorial: frase grande à esquerda, linha divisória e busca na largura toda | Escolha do usuário entre quatro modelos | Confirmada (área de busca definida na D65) |
 | D65 | 2026-11-27 | Busca da abertura no modelo Linhas: campos grandes sublinhados, sem caixa; cidade escolhida em janela com digitação, também na página de resultados | Escolha do usuário entre quatro modelos | Confirmada |
+| D70 | 2026-11-27 | Azul do botão com o ponteiro em cima passa a `#0068d1` e o degradê do avatar sem foto, a `#75757a` e `#55555a`; ajusta a D62 | Contraste mínimo de 4,5 (WCAG AA); escolha do usuário no demo | Confirmada |

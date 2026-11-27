@@ -24,4 +24,4 @@ Ver [como-e.md](../como-e.md): hoje só o de teste se aplica. Os de migração, 
 ## Onde ler
 - Segurança: [segurança](../arquitetura/seguranca.md)
 - Validação e erros: [validação e erros](../padroes/validacao-e-erros.md)
-- Tabelas: [modelo de dados](../../docs/modelo-de-dados.md) (proposta: confirmar antes de virar código)
+- Tabelas: [modelo de dados](../../docs/modelo-de-dados.md) (aprovado, D69)

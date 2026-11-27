@@ -26,3 +26,7 @@ Status: **em vigor** (D25).
 | E-mail | `Email` | Endereço usado para entrar na conta |
 | Senha | `Password` | Segredo usado para entrar na conta |
 | Declaração de maioridade | `hasDeclaredAdulthood` | Afirmação do usuário de que tem 18 anos ou mais |
+| Situação da conta | `AccountStatus` | Ativa, suspensa ou excluída |
+| Documento de termos | `TermsDocument` | Versão publicada dos termos de uso ou da política de privacidade |
+| Aceite dos termos | `TermsAcceptance` | Registro de que um usuário aceitou uma versão |
+| Papel de acesso | `AccessRole` | Permissão especial de uma conta; hoje somente administrador |

@@ -19,7 +19,7 @@ export function NomeDoComponente({ children }: { children: ReactNode }) {
 ## Passos
 1. Procurar no [catálogo](../catalogo.md).
 2. Um componente por arquivo em `shared/ui/src/`, com nome em kebab-case e exportação nomeada.
-3. Valores visuais e de animação vêm de `theme.ts`.
+3. Valores visuais vêm de `theme.css` e os de animação, de `theme.ts`.
 4. Exportar no `src/index.ts` e registrar no catálogo e no README do pacote.
 
 ## Armadilhas

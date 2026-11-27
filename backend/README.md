@@ -12,7 +12,6 @@ Ainda sem código. A pasta tem somente instruções.
 
 ## Antes de começar (fase 2 da história 0001)
 - Instalar o Docker, para o Supabase local.
-- Aprovar o [modelo de dados](../docs/modelo-de-dados.md), ainda proposta.
 
 ## Onde ler
 - [Instruções de backend](../brain/instrucoes/backend.md)

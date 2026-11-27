@@ -28,7 +28,7 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 - [0001](../docs/historias/0001-cadastro-e-login.md): cadastro e login (aprovada, em fases)
 
 ## Documentos do produto
-- [modelo-de-dados.md](../docs/modelo-de-dados.md): tabelas e acessos (proposta)
+- [modelo-de-dados.md](../docs/modelo-de-dados.md): tabelas e acessos (aprovado, D69)
 - [busca.md](../docs/busca.md): busca (em discussão)
 - [design](../docs/design/README.md): visual aprovado (D62) e demo em HTML
 - [integracao-continua.md](../docs/integracao-continua.md): GitHub Actions e SonarQube
@@ -55,3 +55,5 @@ Os quatro primeiros e `como-e.md` são índices: abra a parte indicada, não a p
 - [0018](solucoes/0018-opcoes-de-busca.md): opções de busca e escolha de cidade no demo. Tags: design, busca, cidade, filtro, janela
 - [0019](solucoes/0019-opcoes-de-frases.md): busca em linhas e escolha das frases. Tags: design, início, frases, textos, lugares, busca
 - [0020](solucoes/0020-retirada-dos-paineis.md): imagem na abertura (em aberto) e retirada dos exemplos do demo. Tags: design, demo, abertura, imagem, frases, PR
+- [0021](solucoes/0021-tema-visual.md): tema visual em shared/ui. Tags: tema, Tailwind, cores, fontes, design
+- [0022](solucoes/0022-contraste.md): contraste do botão e do avatar. Tags: design, cores, contraste, acessibilidade, WCAG, tema
